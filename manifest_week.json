@@ -819,5 +819,258 @@
   "theme": "Шуба",
   "role": "key",
   "piece": "короткая коричневая шуба"
+ },
+ {
+  "code": "B4-F1-1",
+  "shop": "PFM",
+  "title": "Рубашка на завязках из хлопка",
+  "color": "Белый",
+  "price": 8300,
+  "url": "https://thepfm.ru/product/rubashka-na-zavyazkah-iz-hlopka-2",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "sel-week/B4/F1-1_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F1",
+  "piece": "белая рубашка"
+ },
+ {
+  "code": "B4-F2-1",
+  "shop": "ROKOVÁYA",
+  "title": "Брюки широкие",
+  "color": "меланж",
+  "price": 6900,
+  "url": "https://rokovaya.ru/product/bryuki-shirokie-melanzh",
+  "sizes_in_stock": [
+   "XS/S",
+   "M/L"
+  ],
+  "files": [
+   "sel-week/B4/F2-1_1.jpg",
+   "sel-week/B4/F2-1_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/F2-1_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F2",
+  "piece": "широкие брюки"
+ },
+ {
+  "code": "B4-F3-1",
+  "shop": "BULATOVA",
+  "title": "Джинсовая рубашка",
+  "color": "Голубой",
+  "price": 17000,
+  "url": "https://bulatovashirts.ru/010399",
+  "sizes_in_stock": [
+   "ONESIZE"
+  ],
+  "files": [
+   "sel-week/B4/F3-1_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "theme": "Водолазка — 10 формул",
+  "role": "F3",
+  "piece": "джинсовая рубашка"
+ },
+ {
+  "code": "B4-F4-1",
+  "shop": "THE PUH",
+  "title": "Укороченный черный оверсайз жакет",
+  "color": "черный",
+  "price": 7500,
+  "url": "https://thepuh.ru/woman/product/50313/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "sel-week/B4/F4-1_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F4",
+  "piece": "жакет"
+ },
+ {
+  "code": "B4-F5-1",
+  "shop": "MISS 38",
+  "title": "Юбка CASCADE длины миди",
+  "color": "белый",
+  "price": 7630,
+  "url": "https://miss-38.ru/skirts/tproduct/459385429852-yubka-cascade-dlini-midi",
+  "sizes_in_stock": [
+   "42(RUS)",
+   "44(RUS)"
+  ],
+  "files": [
+   "sel-week/B4/F5-1_1.jpg",
+   "sel-week/B4/F5-1_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/F5-1_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F5",
+  "piece": "юбка миди"
+ },
+ {
+  "code": "B4-F6-1",
+  "shop": "PFM",
+  "title": "Рубашка в полоску",
+  "color": "Сиреневый",
+  "price": 14500,
+  "url": "https://thepfm.ru/product/rubashka-v-polosku",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "sel-week/B4/F6-1_1.jpg",
+   "sel-week/B4/F6-1_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/F6-1_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F6",
+  "piece": "контрастная рубашка"
+ },
+ {
+  "code": "B4-F7-1",
+  "shop": "PFM",
+  "title": "Юбка на запах из экокожи",
+  "color": "Черный",
+  "price": 8900,
+  "url": "https://thepfm.ru/product/yubka-na-zapah-iz-ekokozhi-2",
+  "sizes_in_stock": [
+   "M-L"
+  ],
+  "files": [
+   "sel-week/B4/F7-1_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "faux leather",
+  "theme": "Водолазка — 10 формул",
+  "role": "F7",
+  "piece": "кожаная юбка"
+ },
+ {
+  "code": "B4-F8-1",
+  "shop": "1811 Eighteen One One",
+  "title": "Брюки палаццо",
+  "color": "Оливковый",
+  "price": 8990,
+  "url": "https://1811stores.com/catalog/bryuki-i-dzhinsy/bryuki-WPA-017601-olive-feb26/",
+  "sizes_in_stock": [
+   "44",
+   "46"
+  ],
+  "files": [
+   "sel-week/B4/F8-1_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "F8",
+  "piece": "брюки палаццо"
+ },
+ {
+  "code": "B4-K1",
+  "shop": "1811 Eighteen One One",
+  "title": "Водолазка",
+  "color": "Черный",
+  "price": 9990,
+  "url": "https://1811stores.com/catalog/trikotazh/vodolazka-WKNIT-203602-black-avg26/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "sel-week/B4/K1_1.jpg",
+   "sel-week/B4/K1_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/K1_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "key",
+  "piece": "чёрная водолазка"
+ },
+ {
+  "code": "B4-K2",
+  "shop": "1811 Eighteen One One",
+  "title": "Водолазка",
+  "color": "Бордовый",
+  "price": 12990,
+  "url": "https://1811stores.com/catalog/trikotazh/vodolazka-WKNIT-106602-bordo-avg26/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "sel-week/B4/K2_1.jpg",
+   "sel-week/B4/K2_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/K2_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "key",
+  "piece": "бордовая водолазка"
+ },
+ {
+  "code": "B4-K3",
+  "shop": "1811 Eighteen One One",
+  "title": "Водолазка",
+  "color": "Молочный",
+  "price": 9990,
+  "url": "https://1811stores.com/catalog/trikotazh/vodolazka-WKNIT-203602-milk-avg26/",
+  "sizes_in_stock": [
+   "M"
+  ],
+  "files": [
+   "sel-week/B4/K3_1.jpg",
+   "sel-week/B4/K3_2.jpg"
+  ],
+  "packshot_file": "sel-week/B4/K3_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "theme": "Водолазка — 10 формул",
+  "role": "key",
+  "piece": "молочная водолазка"
+ },
+ {
+  "code": "B4-K4",
+  "shop": "BOLSHE SENSE",
+  "title": "Водолазка ENOT",
+  "color": "Черный",
+  "price": 11900,
+  "url": "https://bolshesense.ru/catalog/tproduct/832426934-500355177272-vodolazka-enot",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "sel-week/B4/K4_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "theme": "Водолазка — 10 формул",
+  "role": "key",
+  "piece": "чёрная водолазка"
  }
 ]
