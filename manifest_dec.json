@@ -682,5 +682,384 @@
   "checked": "2026-11-29 HTTP 200",
   "note": "",
   "trend": "D9 праздничная обувь"
+ },
+ {
+  "code": "E01",
+  "shop": "THE PUH",
+  "title": "Молочная шуба-бомбер на молнии",
+  "color": "бежевый",
+  "price": 13250,
+  "url": "https://thepuh.ru/woman/product/53050/",
+  "sizes_in_stock": [
+   "42",
+   "44",
+   "46"
+  ],
+  "files": [
+   "capsule/E01_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Шуба на кулиске из меха под норку"
+ },
+ {
+  "code": "E02",
+  "shop": "THE PUH",
+  "title": "Черное двубортное шерстяное пальто с поясом",
+  "color": "черный",
+  "price": 7450,
+  "url": "https://thepuh.ru/woman/product/53102/",
+  "sizes_in_stock": [
+   "M"
+  ],
+  "files": [
+   "capsule/E02_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Двубортное пальто из 100% шерсти"
+ },
+ {
+  "code": "E03",
+  "shop": "2MOOD",
+  "title": "Жакет приталенный из атласа",
+  "color": "коричневый",
+  "price": 24980,
+  "url": "https://www.2moodstore.com/collection/katalog/zhaket_pritalennyy_iz_atlasa_korichnevogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "capsule/E03_1.jpg",
+   "capsule/E03_2.jpg"
+  ],
+  "packshot_file": "capsule/E03_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "no black in stock; brown",
+  "role": "Приталенный блейзер из атласа"
+ },
+ {
+  "code": "E04",
+  "shop": "Eclata",
+  "title": "Топ - бандо в пайетку",
+  "color": "",
+  "price": 4500,
+  "url": "https://eclata.ru/catalog/kostyumy/top-bando-v-pajetku",
+  "sizes_in_stock": [
+   "M-L",
+   "XS-S"
+  ],
+  "files": [
+   "capsule/E04_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Топ в пайетках на тонких бретелях"
+ },
+ {
+  "code": "E05",
+  "shop": "ROKOVÁYA",
+  "title": "Блуза без рукавов атласная",
+  "color": "Молоко",
+  "price": 500,
+  "url": "https://rokovaya.ru/product/bluza-bez-rukavov-atlasnaya-2",
+  "sizes_in_stock": [
+   "M"
+  ],
+  "files": [
+   "capsule/E05_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Атласная блуза с подплечниками"
+ },
+ {
+  "code": "E06",
+  "shop": "PFM",
+  "title": "Джемпер из пушистого трикотажа",
+  "color": "Коричневый",
+  "price": 11500,
+  "url": "https://thepfm.ru/product/dzhemper-iz-pushistogo-trikotazha",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "capsule/E06_1.jpg",
+   "capsule/E06_2.jpg"
+  ],
+  "packshot_file": "capsule/E06_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "not cashmere: fluffy knit",
+  "role": "Свитер из 100% кашемира"
+ },
+ {
+  "code": "E07",
+  "shop": "PFM",
+  "title": "Топ с кружевом атласный",
+  "color": "Графит",
+  "price": 9300,
+  "url": "https://thepfm.ru/product/top-s-kruzhevom-atlasnyy-2",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "capsule/E07_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Приталенная блуза из кружева"
+ },
+ {
+  "code": "E08",
+  "shop": "PFM",
+  "title": "Платье из бархата мини",
+  "color": "Темно-синий",
+  "price": 18900,
+  "url": "https://thepfm.ru/product/platie-iz-barhata-mini",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "capsule/E08_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "dark navy, not black; NO CLEAN PACKSHOT",
+  "role": "Бархатное платье мини с драпировкой"
+ },
+ {
+  "code": "E09",
+  "shop": "MISS 38",
+  "title": "Платье-комбинация LINGERIE",
+  "color": "черный",
+  "price": 4450,
+  "url": "https://miss-38.ru/dress/tproduct/781639665842-plate-kombinatsiya-lingerie",
+  "sizes_in_stock": [
+   "42(RUS)"
+  ],
+  "files": [
+   "capsule/E09_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Платье-комбинация с корсетной вставкой и кружевом"
+ },
+ {
+  "code": "E10",
+  "shop": "MISS 38",
+  "title": "Платье TOPLINE",
+  "color": "черный",
+  "price": 6435,
+  "url": "https://miss-38.ru/dress/tproduct/465546361072-plate-topline",
+  "sizes_in_stock": [
+   "42(RUS)",
+   "44(RUS)",
+   "46(RUS)"
+  ],
+  "files": [
+   "capsule/E10_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "no rhinestone knit dress in her shops; plain black dress; NO CLEAN PACKSHOT",
+  "role": "Трикотажное платье миди со стразами"
+ },
+ {
+  "code": "E11",
+  "shop": "ROKOVÁYA",
+  "title": "Юбка атласная",
+  "color": "черный",
+  "price": 2000,
+  "url": "https://rokovaya.ru/product/yubka-atlasnaya",
+  "sizes_in_stock": [
+   "XS/S"
+  ],
+  "files": [
+   "capsule/E11_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Расклешенная юбка макси из атласа"
+ },
+ {
+  "code": "E12",
+  "shop": "2MOOD",
+  "title": "Юбка вязаная с люрексом",
+  "color": "черный",
+  "price": 18980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_vyazanaya_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "capsule/E12_1.jpg",
+   "capsule/E12_2.jpg"
+  ],
+  "packshot_file": "capsule/E12_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "black lurex knit, not gold",
+  "role": "Миди-юбка из пряжи с мерцанием"
+ },
+ {
+  "code": "E13",
+  "shop": "PFM",
+  "title": "Брюки из жаккарда",
+  "color": "Черный",
+  "price": 14500,
+  "url": "https://thepfm.ru/product/bryuki-iz-zhakkarda",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "capsule/E13_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Объемные брюки из атласного жаккарда"
+ },
+ {
+  "code": "E14",
+  "shop": "2MOOD",
+  "title": "Брюки укороченные со стрелками",
+  "color": "черный",
+  "price": 12980,
+  "url": "https://www.2moodstore.com/collection/katalog/bryuki_ukorochennye_so_strelkami_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "capsule/E14_1.jpg",
+   "capsule/E14_2.jpg"
+  ],
+  "packshot_file": "capsule/E14_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Прямые брюки со стрелками"
+ },
+ {
+  "code": "E15",
+  "shop": "WYSH",
+  "title": "Сатиновые молочные мюли",
+  "color": "бежевый",
+  "price": 5592,
+  "url": "https://wysh-brand.com/product/satinovye-molochnye-myuli",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39"
+  ],
+  "files": [
+   "capsule/E15_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Атласные босоножки с подвеской"
+ },
+ {
+  "code": "E16",
+  "shop": "ASKENT",
+  "title": "Ботильоны",
+  "color": "черный",
+  "price": 28000,
+  "url": "https://askent.ru/cat/obuv/botilony_25088t_01_03/",
+  "sizes_in_stock": [
+   "37"
+  ],
+  "files": [
+   "capsule/E16_1.jpg",
+   "capsule/E16_2.jpg"
+  ],
+  "packshot_file": "capsule/E16_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Ботильоны из овечьей кожи"
+ },
+ {
+  "code": "E17",
+  "shop": "WYSH",
+  "title": "Шоколадные ботфорты на шпильке",
+  "color": "коричневый",
+  "price": 9990,
+  "url": "https://wysh-brand.com/product/shokoladnye-botforty-na-shpilke",
+  "sizes_in_stock": [
+   "38",
+   "39"
+  ],
+  "files": [
+   "capsule/E17_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Высокие сапоги на каблуке из овечьей кожи"
+ },
+ {
+  "code": "E18",
+  "shop": "WYSH",
+  "title": "Черный клатч",
+  "color": "черный",
+  "price": 5391,
+  "url": "https://wysh-brand.com/product/sumka-zhenskaya-99-037-blk",
+  "sizes_in_stock": [
+   "ONE SIZE"
+  ],
+  "files": [
+   "capsule/E18_1.jpg",
+   "capsule/E18_2.jpg"
+  ],
+  "packshot_file": "capsule/E18_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Клатч с золотистым декором"
+ },
+ {
+  "code": "E25",
+  "shop": "Eclata",
+  "title": "Шарф из экомеха под норку в молочном цвете",
+  "color": "молочном",
+  "price": 9100,
+  "url": "https://eclata.ru/catalog/aksessuary/sharf-iz-ekomeha-pod-norku-v-molochnom-cvete",
+  "sizes_in_stock": [
+   "(no size)"
+  ],
+  "files": [
+   "capsule/E25_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Шарф из искусственного меха"
+ },
+ {
+  "code": "E26",
+  "shop": "BULATOVA",
+  "title": "Жакет бархат классика",
+  "color": "Чёрный",
+  "price": 30000,
+  "url": "https://bulatovashirts.ru/010532",
+  "sizes_in_stock": [
+   "S/M"
+  ],
+  "files": [
+   "capsule/E26_1.jpg",
+   "capsule/E26_2.jpg"
+  ],
+  "packshot_file": "capsule/E26_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "role": "Приталенный жакет из бархата"
  }
 ]
