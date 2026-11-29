@@ -701,7 +701,21 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Шуба на кулиске из меха под норку"
+  "role": "Шуба на кулиске из меха под норку",
+  "all_files": [
+   "capsule/all/E01_1.jpg",
+   "capsule/all/E01_2.jpg",
+   "capsule/all/E01_3.jpg",
+   "capsule/all/E01_4.jpg",
+   "capsule/all/E01_5.jpg",
+   "capsule/all/E01_6.jpg",
+   "capsule/all/E01_7.jpg",
+   "capsule/all/E01_8.jpg",
+   "capsule/all/E01_9.jpg",
+   "capsule/all/E01_10.jpg",
+   "capsule/all/E01_11.jpg",
+   "capsule/all/E01_12.jpg"
+  ]
  },
  {
   "code": "E02",
@@ -719,7 +733,19 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Двубортное пальто из 100% шерсти"
+  "role": "Двубортное пальто из 100% шерсти",
+  "all_files": [
+   "capsule/all/E02_1.jpg",
+   "capsule/all/E02_2.jpg",
+   "capsule/all/E02_3.jpg",
+   "capsule/all/E02_4.jpg",
+   "capsule/all/E02_5.jpg",
+   "capsule/all/E02_6.jpg",
+   "capsule/all/E02_7.jpg",
+   "capsule/all/E02_8.jpg",
+   "capsule/all/E02_9.jpg",
+   "capsule/all/E02_10.jpg"
+  ]
  },
  {
   "code": "E03",
@@ -739,7 +765,18 @@
   "packshot_file": "capsule/E03_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "no black in stock; brown",
-  "role": "Приталенный блейзер из атласа"
+  "role": "Приталенный блейзер из атласа",
+  "all_files": [
+   "capsule/all/E03_1.jpg",
+   "capsule/all/E03_2.jpg",
+   "capsule/all/E03_3.jpg",
+   "capsule/all/E03_4.jpg",
+   "capsule/all/E03_5.jpg",
+   "capsule/all/E03_6.jpg",
+   "capsule/all/E03_7.jpg",
+   "capsule/all/E03_8.jpg",
+   "capsule/all/E03_9.jpg"
+  ]
  },
  {
   "code": "E04",
@@ -758,7 +795,14 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Топ в пайетках на тонких бретелях"
+  "role": "Топ в пайетках на тонких бретелях",
+  "all_files": [
+   "capsule/all/E04_1.jpg",
+   "capsule/all/E04_2.jpg",
+   "capsule/all/E04_3.jpg",
+   "capsule/all/E04_4.jpg",
+   "capsule/all/E04_5.jpg"
+  ]
  },
  {
   "code": "E05",
@@ -775,8 +819,16 @@
   ],
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
-  "note": "NO CLEAN PACKSHOT",
-  "role": "Атласная блуза с подплечниками"
+  "note": "NO CLEAN PACKSHOT; real sale: 500 ₽ (was 5 500 ₽), sizes M, L in stock",
+  "role": "Атласная блуза с подплечниками",
+  "all_files": [
+   "capsule/all/E05_1.jpg",
+   "capsule/all/E05_2.jpg",
+   "capsule/all/E05_3.jpg",
+   "capsule/all/E05_4.jpg",
+   "capsule/all/E05_5.jpg"
+  ],
+  "old_price": 5500
  },
  {
   "code": "E06",
@@ -795,7 +847,17 @@
   "packshot_file": "capsule/E06_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "not cashmere: fluffy knit",
-  "role": "Свитер из 100% кашемира"
+  "role": "Свитер из 100% кашемира",
+  "all_files": [
+   "capsule/all/E06_1.jpg",
+   "capsule/all/E06_2.jpg",
+   "capsule/all/E06_3.jpg",
+   "capsule/all/E06_4.jpg",
+   "capsule/all/E06_5.jpg",
+   "capsule/all/E06_6.jpg",
+   "capsule/all/E06_7.jpg",
+   "capsule/all/E06_8.jpg"
+  ]
  },
  {
   "code": "E07",
@@ -814,7 +876,15 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Приталенная блуза из кружева"
+  "role": "Приталенная блуза из кружева",
+  "all_files": [
+   "capsule/all/E07_1.jpg",
+   "capsule/all/E07_2.jpg",
+   "capsule/all/E07_3.jpg",
+   "capsule/all/E07_4.jpg",
+   "capsule/all/E07_5.jpg",
+   "capsule/all/E07_6.jpg"
+  ]
  },
  {
   "code": "E08",
@@ -833,7 +903,20 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "dark navy, not black; NO CLEAN PACKSHOT",
-  "role": "Бархатное платье мини с драпировкой"
+  "role": "Бархатное платье мини с драпировкой",
+  "all_files": [
+   "capsule/all/E08_1.jpg",
+   "capsule/all/E08_2.jpg",
+   "capsule/all/E08_3.jpg",
+   "capsule/all/E08_4.jpg",
+   "capsule/all/E08_5.jpg",
+   "capsule/all/E08_6.jpg",
+   "capsule/all/E08_7.jpg",
+   "capsule/all/E08_8.jpg",
+   "capsule/all/E08_9.jpg",
+   "capsule/all/E08_10.jpg",
+   "capsule/all/E08_11.jpg"
+  ]
  },
  {
   "code": "E09",
@@ -851,7 +934,15 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Платье-комбинация с корсетной вставкой и кружевом"
+  "role": "Платье-комбинация с корсетной вставкой и кружевом",
+  "all_files": [
+   "capsule/all/E09_1.jpg",
+   "capsule/all/E09_2.jpg",
+   "capsule/all/E09_3.jpg",
+   "capsule/all/E09_4.jpg",
+   "capsule/all/E09_5.jpg",
+   "capsule/all/E09_6.jpg"
+  ]
  },
  {
   "code": "E10",
@@ -871,7 +962,13 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "no rhinestone knit dress in her shops; plain black dress; NO CLEAN PACKSHOT",
-  "role": "Трикотажное платье миди со стразами"
+  "role": "Трикотажное платье миди со стразами",
+  "all_files": [
+   "capsule/all/E10_1.jpg",
+   "capsule/all/E10_2.jpg",
+   "capsule/all/E10_3.jpg",
+   "capsule/all/E10_4.jpg"
+  ]
  },
  {
   "code": "E11",
@@ -888,8 +985,14 @@
   ],
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
-  "note": "NO CLEAN PACKSHOT",
-  "role": "Расклешенная юбка макси из атласа"
+  "note": "NO CLEAN PACKSHOT; real sale: 2 000 ₽ (was 10 500 ₽), sizes XS/S, L in stock",
+  "role": "Расклешенная юбка макси из атласа",
+  "all_files": [
+   "capsule/all/E11_1.jpg",
+   "capsule/all/E11_2.jpg",
+   "capsule/all/E11_3.jpg"
+  ],
+  "old_price": 10500
  },
  {
   "code": "E12",
@@ -908,7 +1011,18 @@
   "packshot_file": "capsule/E12_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "black lurex knit, not gold",
-  "role": "Миди-юбка из пряжи с мерцанием"
+  "role": "Миди-юбка из пряжи с мерцанием",
+  "all_files": [
+   "capsule/all/E12_1.jpg",
+   "capsule/all/E12_2.jpg",
+   "capsule/all/E12_3.jpg",
+   "capsule/all/E12_4.jpg",
+   "capsule/all/E12_5.jpg",
+   "capsule/all/E12_6.jpg",
+   "capsule/all/E12_7.jpg",
+   "capsule/all/E12_8.jpg",
+   "capsule/all/E12_9.jpg"
+  ]
  },
  {
   "code": "E13",
@@ -926,7 +1040,15 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Объемные брюки из атласного жаккарда"
+  "role": "Объемные брюки из атласного жаккарда",
+  "all_files": [
+   "capsule/all/E13_1.jpg",
+   "capsule/all/E13_2.jpg",
+   "capsule/all/E13_3.jpg",
+   "capsule/all/E13_4.jpg",
+   "capsule/all/E13_5.jpg",
+   "capsule/all/E13_6.jpg"
+  ]
  },
  {
   "code": "E14",
@@ -946,7 +1068,16 @@
   "packshot_file": "capsule/E14_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "",
-  "role": "Прямые брюки со стрелками"
+  "role": "Прямые брюки со стрелками",
+  "all_files": [
+   "capsule/all/E14_1.jpg",
+   "capsule/all/E14_2.jpg",
+   "capsule/all/E14_3.jpg",
+   "capsule/all/E14_4.jpg",
+   "capsule/all/E14_5.jpg",
+   "capsule/all/E14_6.jpg",
+   "capsule/all/E14_7.jpg"
+  ]
  },
  {
   "code": "E15",
@@ -966,7 +1097,16 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Атласные босоножки с подвеской"
+  "role": "Атласные босоножки с подвеской",
+  "all_files": [
+   "capsule/all/E15_1.jpg",
+   "capsule/all/E15_2.jpg",
+   "capsule/all/E15_3.jpg",
+   "capsule/all/E15_4.jpg",
+   "capsule/all/E15_5.jpg",
+   "capsule/all/E15_6.jpg",
+   "capsule/all/E15_7.jpg"
+  ]
  },
  {
   "code": "E16",
@@ -985,7 +1125,17 @@
   "packshot_file": "capsule/E16_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "",
-  "role": "Ботильоны из овечьей кожи"
+  "role": "Ботильоны из овечьей кожи",
+  "all_files": [
+   "capsule/all/E16_1.jpg",
+   "capsule/all/E16_2.jpg",
+   "capsule/all/E16_3.jpg",
+   "capsule/all/E16_4.jpg",
+   "capsule/all/E16_5.jpg",
+   "capsule/all/E16_6.jpg",
+   "capsule/all/E16_7.jpg",
+   "capsule/all/E16_8.jpg"
+  ]
  },
  {
   "code": "E17",
@@ -1004,7 +1154,16 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Высокие сапоги на каблуке из овечьей кожи"
+  "role": "Высокие сапоги на каблуке из овечьей кожи",
+  "all_files": [
+   "capsule/all/E17_1.jpg",
+   "capsule/all/E17_2.jpg",
+   "capsule/all/E17_3.jpg",
+   "capsule/all/E17_4.jpg",
+   "capsule/all/E17_5.jpg",
+   "capsule/all/E17_6.jpg",
+   "capsule/all/E17_7.jpg"
+  ]
  },
  {
   "code": "E18",
@@ -1023,7 +1182,13 @@
   "packshot_file": "capsule/E18_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "",
-  "role": "Клатч с золотистым декором"
+  "role": "Клатч с золотистым декором",
+  "all_files": [
+   "capsule/all/E18_1.jpg",
+   "capsule/all/E18_2.jpg",
+   "capsule/all/E18_3.jpg",
+   "capsule/all/E18_4.jpg"
+  ]
  },
  {
   "code": "E25",
@@ -1041,7 +1206,21 @@
   "packshot_file": null,
   "checked": "2026-11-29 HTTP 200",
   "note": "NO CLEAN PACKSHOT",
-  "role": "Шарф из искусственного меха"
+  "role": "Шарф из искусственного меха",
+  "all_files": [
+   "capsule/all/E25_1.jpg",
+   "capsule/all/E25_2.jpg",
+   "capsule/all/E25_3.jpg",
+   "capsule/all/E25_4.jpg",
+   "capsule/all/E25_5.jpg",
+   "capsule/all/E25_6.jpg",
+   "capsule/all/E25_7.jpg",
+   "capsule/all/E25_8.jpg",
+   "capsule/all/E25_9.jpg",
+   "capsule/all/E25_10.jpg",
+   "capsule/all/E25_11.jpg",
+   "capsule/all/E25_12.jpg"
+  ]
  },
  {
   "code": "E26",
@@ -1060,6 +1239,18 @@
   "packshot_file": "capsule/E26_1.jpg",
   "checked": "2026-11-29 HTTP 200",
   "note": "stock not tracked",
-  "role": "Приталенный жакет из бархата"
+  "role": "Приталенный жакет из бархата",
+  "all_files": [
+   "capsule/all/E26_1.jpg",
+   "capsule/all/E26_2.jpg",
+   "capsule/all/E26_3.jpg",
+   "capsule/all/E26_4.jpg",
+   "capsule/all/E26_5.jpg",
+   "capsule/all/E26_6.jpg",
+   "capsule/all/E26_7.jpg",
+   "capsule/all/E26_8.jpg",
+   "capsule/all/E26_9.jpg",
+   "capsule/all/E26_10.jpg"
+  ]
  }
 ]
