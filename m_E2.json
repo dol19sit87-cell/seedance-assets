@@ -1,0 +1,191 @@
+[
+ {
+  "code": "E11",
+  "shop": "ROKOVÁYA",
+  "title": "Юбка атласная",
+  "color": "черный",
+  "price": 2000,
+  "url": "https://rokovaya.ru/product/yubka-atlasnaya",
+  "sizes_in_stock": [
+   "XS/S"
+  ],
+  "files": [
+   "capsule/E11_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Расклешенная юбка макси из атласа"
+ },
+ {
+  "code": "E12",
+  "shop": "2MOOD",
+  "title": "Юбка вязаная с люрексом",
+  "color": "черный",
+  "price": 18980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_vyazanaya_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "capsule/E12_1.jpg",
+   "capsule/E12_2.jpg"
+  ],
+  "packshot_file": "capsule/E12_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "black lurex knit, not gold",
+  "role": "Миди-юбка из пряжи с мерцанием"
+ },
+ {
+  "code": "E13",
+  "shop": "PFM",
+  "title": "Брюки из жаккарда",
+  "color": "Черный",
+  "price": 14500,
+  "url": "https://thepfm.ru/product/bryuki-iz-zhakkarda",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "capsule/E13_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Объемные брюки из атласного жаккарда"
+ },
+ {
+  "code": "E14",
+  "shop": "2MOOD",
+  "title": "Брюки укороченные со стрелками",
+  "color": "черный",
+  "price": 12980,
+  "url": "https://www.2moodstore.com/collection/katalog/bryuki_ukorochennye_so_strelkami_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "capsule/E14_1.jpg",
+   "capsule/E14_2.jpg"
+  ],
+  "packshot_file": "capsule/E14_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Прямые брюки со стрелками"
+ },
+ {
+  "code": "E15",
+  "shop": "WYSH",
+  "title": "Сатиновые молочные мюли",
+  "color": "бежевый",
+  "price": 5592,
+  "url": "https://wysh-brand.com/product/satinovye-molochnye-myuli",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39"
+  ],
+  "files": [
+   "capsule/E15_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Атласные босоножки с подвеской"
+ },
+ {
+  "code": "E16",
+  "shop": "ASKENT",
+  "title": "Ботильоны",
+  "color": "черный",
+  "price": 28000,
+  "url": "https://askent.ru/cat/obuv/botilony_25088t_01_03/",
+  "sizes_in_stock": [
+   "37"
+  ],
+  "files": [
+   "capsule/E16_1.jpg",
+   "capsule/E16_2.jpg"
+  ],
+  "packshot_file": "capsule/E16_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Ботильоны из овечьей кожи"
+ },
+ {
+  "code": "E17",
+  "shop": "WYSH",
+  "title": "Шоколадные ботфорты на шпильке",
+  "color": "коричневый",
+  "price": 9990,
+  "url": "https://wysh-brand.com/product/shokoladnye-botforty-na-shpilke",
+  "sizes_in_stock": [
+   "38",
+   "39"
+  ],
+  "files": [
+   "capsule/E17_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Высокие сапоги на каблуке из овечьей кожи"
+ },
+ {
+  "code": "E18",
+  "shop": "WYSH",
+  "title": "Черный клатч",
+  "color": "черный",
+  "price": 5391,
+  "url": "https://wysh-brand.com/product/sumka-zhenskaya-99-037-blk",
+  "sizes_in_stock": [
+   "ONE SIZE"
+  ],
+  "files": [
+   "capsule/E18_1.jpg",
+   "capsule/E18_2.jpg"
+  ],
+  "packshot_file": "capsule/E18_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "role": "Клатч с золотистым декором"
+ },
+ {
+  "code": "E25",
+  "shop": "Eclata",
+  "title": "Шарф из экомеха под норку в молочном цвете",
+  "color": "молочном",
+  "price": 9100,
+  "url": "https://eclata.ru/catalog/aksessuary/sharf-iz-ekomeha-pod-norku-v-molochnom-cvete",
+  "sizes_in_stock": [
+   "(no size)"
+  ],
+  "files": [
+   "capsule/E25_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "NO CLEAN PACKSHOT",
+  "role": "Шарф из искусственного меха"
+ },
+ {
+  "code": "E26",
+  "shop": "BULATOVA",
+  "title": "Жакет бархат классика",
+  "color": "Чёрный",
+  "price": 30000,
+  "url": "https://bulatovashirts.ru/010532",
+  "sizes_in_stock": [
+   "S/M"
+  ],
+  "files": [
+   "capsule/E26_1.jpg",
+   "capsule/E26_2.jpg"
+  ],
+  "packshot_file": "capsule/E26_1.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "role": "Приталенный жакет из бархата"
+ }
+]

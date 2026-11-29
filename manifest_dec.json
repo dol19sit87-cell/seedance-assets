@@ -1,0 +1,686 @@
+[
+ {
+  "code": "D1a",
+  "shop": "2MOOD",
+  "title": "Платье-мини из бархата",
+  "color": "черный",
+  "price": 16980,
+  "url": "https://www.2moodstore.com/collection/katalog/plate_mini_iz_barkhata_chernogo_tsveta_1/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "products/D1a_1.jpg",
+   "products/D1a_2.jpg"
+  ],
+  "packshot_file": "products/D1a_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D1 бархат"
+ },
+ {
+  "code": "D1b",
+  "shop": "2MOOD",
+  "title": "Платье из бархата с открытой спиной",
+  "color": "темно-коричневый",
+  "price": 29980,
+  "url": "https://www.2moodstore.com/collection/katalog/plate_iz_barkhata_s_otkrytoy_spinoy_shokoladnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D1b_1.jpg",
+   "products/D1b_2.jpg"
+  ],
+  "packshot_file": "products/D1b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D1 бархат"
+ },
+ {
+  "code": "D1c",
+  "shop": "PFM",
+  "title": "Жакет из бархата",
+  "color": "Черный",
+  "price": 29900,
+  "url": "https://thepfm.ru/product/zhaket-iz-barhata",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D1c_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D1 бархат"
+ },
+ {
+  "code": "D1d",
+  "shop": "BULATOVA",
+  "title": "Брюки бархат прямые",
+  "color": "Чёрный",
+  "price": 18000,
+  "url": "https://bulatovashirts.ru/010533",
+  "sizes_in_stock": [
+   "S/M"
+  ],
+  "files": [
+   "products/D1d_1.jpg",
+   "products/D1d_2.jpg"
+  ],
+  "packshot_file": "products/D1d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "trend": "D1 бархат"
+ },
+ {
+  "code": "D2a",
+  "shop": "PFM",
+  "title": "Кардиган из пайеток",
+  "color": "Черный",
+  "price": 11900,
+  "url": "https://thepfm.ru/product/kardigan-iz-payetok",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "products/D2a_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D2 пайетки и блеск"
+ },
+ {
+  "code": "D2b",
+  "shop": "2MOOD",
+  "title": "Юбка вязаная с люрексом",
+  "color": "молочный",
+  "price": 18980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_vyazanaya_molochnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D2b_1.jpg",
+   "products/D2b_2.jpg"
+  ],
+  "packshot_file": "products/D2b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D2 пайетки и блеск"
+ },
+ {
+  "code": "D2c",
+  "shop": "MISS 38",
+  "title": "Платье DAZZLE с пайетками",
+  "color": "молочный",
+  "price": 5530,
+  "url": "https://miss-38.ru/dress/tproduct/361248731692-plate-dazzle-s-paietkami",
+  "sizes_in_stock": [
+   "Onesize"
+  ],
+  "files": [
+   "products/D2c_1.jpg",
+   "products/D2c_2.jpg"
+  ],
+  "packshot_file": "products/D2c_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D2 пайетки и блеск"
+ },
+ {
+  "code": "D2d",
+  "shop": "Eclata",
+  "title": "Юбка в пайетку",
+  "color": "",
+  "price": 15800,
+  "url": "https://eclata.ru/catalog/yubki/yubka-v-pajetku",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "products/D2d_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D2 пайетки и блеск"
+ },
+ {
+  "code": "D3a",
+  "shop": "PFM",
+  "title": "Топ с кружевом",
+  "color": "Черный",
+  "price": 9300,
+  "url": "https://thepfm.ru/product/top-s-kruzhevom",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D3a_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D3 кружево"
+ },
+ {
+  "code": "D3b",
+  "shop": "1811 Eighteen One One",
+  "title": "Юбка миди из кружева",
+  "color": "Черный",
+  "price": 7990,
+  "url": "https://1811stores.com/catalog/yubki/yubki-midi-iz-kruzheva-WSK-068601-black-mart26/",
+  "sizes_in_stock": [
+   "42"
+  ],
+  "files": [
+   "products/D3b_1.jpg",
+   "products/D3b_2.jpg"
+  ],
+  "packshot_file": "products/D3b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D3 кружево"
+ },
+ {
+  "code": "D3c",
+  "shop": "Eclata",
+  "title": "Комбинация с кружевной баской",
+  "color": "",
+  "price": 16500,
+  "url": "https://eclata.ru/catalog/platjya/kombinaciya-s-kruzhevnoj-baskoj",
+  "sizes_in_stock": [
+   "M-L",
+   "XS-S"
+  ],
+  "files": [
+   "products/D3c_1.jpg",
+   "products/D3c_2.jpg"
+  ],
+  "packshot_file": "products/D3c_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D3 кружево"
+ },
+ {
+  "code": "D3d",
+  "shop": "1811 Eighteen One One",
+  "title": "Платье мини из кружева",
+  "color": "Молочный",
+  "price": 9990,
+  "url": "https://1811stores.com/catalog/platya/plate-WDR-156601-milk-april26/",
+  "sizes_in_stock": [
+   "44"
+  ],
+  "files": [
+   "products/D3d_1.jpg",
+   "products/D3d_2.jpg"
+  ],
+  "packshot_file": "products/D3d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D3 кружево"
+ },
+ {
+  "code": "D4a",
+  "shop": "MISS 38",
+  "title": "Платье-сетка BLOSSOM",
+  "color": "бежевый",
+  "price": 6540,
+  "url": "https://miss-38.ru/dress/tproduct/711505984682-plate-setka-blossom",
+  "sizes_in_stock": [
+   "42(RUS)"
+  ],
+  "files": [
+   "products/D4a_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D4 прозрачность и сетка"
+ },
+ {
+  "code": "D4b",
+  "shop": "PFM",
+  "title": "Рубашка из шифона",
+  "color": "Малиновый",
+  "price": 14500,
+  "url": "https://thepfm.ru/product/rubashka-iz-shifona-f88cbc",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D4b_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D4 прозрачность и сетка"
+ },
+ {
+  "code": "D4c",
+  "shop": "BULATOVA",
+  "title": "Юбка шелк/шифон",
+  "color": "Чёрный",
+  "price": 15000,
+  "url": "https://bulatovashirts.ru/010541",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D4c_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "trend": "D4 прозрачность и сетка"
+ },
+ {
+  "code": "D4d",
+  "shop": "2MOOD",
+  "title": "Платье миди с юбкой из органзы",
+  "color": "золотой",
+  "price": 29980,
+  "url": "https://www.2moodstore.com/collection/katalog/plate_midi_s_yubkoy_iz_organzy_zolotogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D4d_1.jpg",
+   "products/D4d_2.jpg"
+  ],
+  "packshot_file": "products/D4d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D4 прозрачность и сетка"
+ },
+ {
+  "code": "D5a",
+  "shop": "2MOOD",
+  "title": "Платье мини из крепа",
+  "color": "красный",
+  "price": 15980,
+  "url": "https://www.2moodstore.com/collection/katalog/plate_mini_iz_krepa_krasnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D5a_1.jpg",
+   "products/D5a_2.jpg"
+  ],
+  "packshot_file": "products/D5a_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D5 красный"
+ },
+ {
+  "code": "D5b",
+  "shop": "1811 Eighteen One One",
+  "title": "Жакет приталенный из пальтовой ткани",
+  "color": "Красный",
+  "price": 12990,
+  "url": "https://1811stores.com/catalog/zhakety/zhaket-WJA-050601-red-jan26/",
+  "sizes_in_stock": [
+   "42",
+   "44"
+  ],
+  "files": [
+   "products/D5b_1.jpg",
+   "products/D5b_2.jpg"
+  ],
+  "packshot_file": "products/D5b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D5 красный"
+ },
+ {
+  "code": "D5c",
+  "shop": "BOLSHE SENSE",
+  "title": "Платье Mona Liza",
+  "color": "Красный",
+  "price": 11900,
+  "url": "https://bolshesense.ru/catalog/tproduct/832426934-946944425181-plate-mona-liza",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D5c_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "trend": "D5 красный"
+ },
+ {
+  "code": "D5d",
+  "shop": "PFM",
+  "title": "Платье с фигурным декольте",
+  "color": "Красный",
+  "price": 19900,
+  "url": "https://thepfm.ru/product/platie-s-figurnym-dekolte",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "products/D5d_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D5 красный"
+ },
+ {
+  "code": "D6a",
+  "shop": "MISS 38",
+  "title": "Шарф FAUXELLE из экомеха",
+  "color": "коричневый",
+  "price": 5520,
+  "url": "https://miss-38.ru/catalog/tproduct/207976642092-sharf-fauxelle-iz-ekomeha",
+  "sizes_in_stock": [
+   "Onesize"
+  ],
+  "files": [
+   "products/D6a_1.jpg",
+   "products/D6a_2.jpg"
+  ],
+  "packshot_file": "products/D6a_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D6 мех"
+ },
+ {
+  "code": "D6b",
+  "shop": "Eclata",
+  "title": "Шарф из экомеха под норку",
+  "color": "",
+  "price": 9100,
+  "url": "https://eclata.ru/catalog/aksessuary/sharf-iz-ekomeha-pod-norku",
+  "sizes_in_stock": [
+   "(no size)"
+  ],
+  "files": [
+   "products/D6b_1.jpg",
+   "products/D6b_2.jpg"
+  ],
+  "packshot_file": "products/D6b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D6 мех"
+ },
+ {
+  "code": "D6c",
+  "shop": "THE PUH",
+  "title": "Короткая шуба из эко-меха в цвете шоколад",
+  "color": "шоколад",
+  "price": 10500,
+  "url": "https://thepuh.ru/woman/product/54911/",
+  "sizes_in_stock": [
+   "S 42",
+   "M 44"
+  ],
+  "files": [
+   "products/D6c_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D6 мех"
+ },
+ {
+  "code": "D6d",
+  "shop": "ROKOVÁYA",
+  "title": "Болеро меховое",
+  "color": "шоколад",
+  "price": 10000,
+  "url": "https://rokovaya.ru/product/bolero-iz-eko-meha",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D6d_1.jpg",
+   "products/D6d_2.jpg"
+  ],
+  "packshot_file": "products/D6d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D6 мех"
+ },
+ {
+  "code": "D7a",
+  "shop": "PFM",
+  "title": "Комбинация макси",
+  "color": "Черный",
+  "price": 17500,
+  "url": "https://thepfm.ru/product/kombinatsiya-maksi",
+  "sizes_in_stock": [
+   "XS-S",
+   "S-M"
+  ],
+  "files": [
+   "products/D7a_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D7 атлас и комбинации"
+ },
+ {
+  "code": "D7b",
+  "shop": "MISS 38",
+  "title": "Комбинация RAVEN SILK",
+  "color": "черный",
+  "price": 8500,
+  "url": "https://miss-38.ru/dress/tproduct/759579043343-kombinatsiya-raven-silk",
+  "sizes_in_stock": [
+   "Onesize"
+  ],
+  "files": [
+   "products/D7b_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D7 атлас и комбинации"
+ },
+ {
+  "code": "D7c",
+  "shop": "PFM",
+  "title": "Брюки атласные",
+  "color": "Бордовый",
+  "price": 9900,
+  "url": "https://thepfm.ru/product/bryuki-atlasnye",
+  "sizes_in_stock": [
+   "XS-S"
+  ],
+  "files": [
+   "products/D7c_1.jpg",
+   "products/D7c_2.jpg"
+  ],
+  "packshot_file": "products/D7c_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D7 атлас и комбинации"
+ },
+ {
+  "code": "D7d",
+  "shop": "1811 Eighteen One One",
+  "title": "Юбка из сатина",
+  "color": "Шоколадный",
+  "price": 6990,
+  "url": "https://1811stores.com/catalog/yubki/yubka-iz-satina-WSK-069601-choc-jan26/",
+  "sizes_in_stock": [
+   "42"
+  ],
+  "files": [
+   "products/D7d_1.jpg",
+   "products/D7d_2.jpg"
+  ],
+  "packshot_file": "products/D7d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D7 атлас и комбинации"
+ },
+ {
+  "code": "D8a",
+  "shop": "2MOOD",
+  "title": "Бархатный клатч с кисточкой",
+  "color": "черный",
+  "price": 6980,
+  "url": "https://www.2moodstore.com/collection/katalog/barkhatnyy_klatch_s_kistochkoy_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D8a_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D8 праздничные сумки"
+ },
+ {
+  "code": "D8b",
+  "shop": "WYSH",
+  "title": "Черный клатч с бахромой",
+  "color": "черный",
+  "price": 5391,
+  "url": "https://wysh-brand.com/product/chernyy-klatch-s-bahromoy",
+  "sizes_in_stock": [
+   "ONE SIZE"
+  ],
+  "files": [
+   "products/D8b_1.jpg",
+   "products/D8b_2.jpg"
+  ],
+  "packshot_file": "products/D8b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D8 праздничные сумки"
+ },
+ {
+  "code": "D8c",
+  "shop": "BULATOVA",
+  "title": "Сумка бархат /золото цветок",
+  "color": "Чёрный",
+  "price": 9000,
+  "url": "https://bulatovashirts.ru/010548",
+  "sizes_in_stock": [
+   "ONESIZE"
+  ],
+  "files": [
+   "products/D8c_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-11-29 HTTP 200",
+  "note": "stock not tracked",
+  "trend": "D8 праздничные сумки"
+ },
+ {
+  "code": "D8d",
+  "shop": "Eclata",
+  "title": "Клатч - конверт в красном цвете",
+  "color": "красном",
+  "price": 6900,
+  "url": "https://eclata.ru/catalog/aksessuary/klatch-konvert-v-krasnom-cvete",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "products/D8d_1.jpg",
+   "products/D8d_2.jpg"
+  ],
+  "packshot_file": "products/D8d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D8 праздничные сумки"
+ },
+ {
+  "code": "D9a",
+  "shop": "TODIZAIN",
+  "title": "ТУФЛИ С КВАДРАТНЫМ МЫСОМ, ЦВЕТ ГОЛУБОЙ",
+  "color": "голубой",
+  "price": 23920,
+  "url": "https://tod-store.ru/shop/tufli-s-kvadratnym-mysom-cvet-goluboj/",
+  "sizes_in_stock": [
+   "37",
+   "38"
+  ],
+  "files": [
+   "products/D9a_1.jpg",
+   "products/D9a_2.jpg"
+  ],
+  "packshot_file": "products/D9a_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D9 праздничная обувь"
+ },
+ {
+  "code": "D9b",
+  "shop": "WYSH",
+  "title": "Черные лаковые босоножки на низком каблуке",
+  "color": "черный",
+  "price": 3990,
+  "url": "https://wysh-brand.com/product/chernye-lakovye-bosonozhki-na-nizkom-kabluke",
+  "sizes_in_stock": [
+   "37"
+  ],
+  "files": [
+   "products/D9b_1.jpg",
+   "products/D9b_2.jpg"
+  ],
+  "packshot_file": "products/D9b_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D9 праздничная обувь"
+ },
+ {
+  "code": "D9c",
+  "shop": "ASKENT",
+  "title": "Лодочки из меха",
+  "color": "облачное небо",
+  "price": 25500,
+  "url": "https://askent.ru/cat/obuv/tufli_24114_03_02/",
+  "sizes_in_stock": [
+   "37",
+   "39"
+  ],
+  "files": [
+   "products/D9c_1.jpg",
+   "products/D9c_2.jpg"
+  ],
+  "packshot_file": "products/D9c_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D9 праздничная обувь"
+ },
+ {
+  "code": "D9d",
+  "shop": "WYSH",
+  "title": "Бордовые туфли на платформе",
+  "color": "винный",
+  "price": 3992,
+  "url": "https://wysh-brand.com/product/lodochki-21-024-04",
+  "sizes_in_stock": [
+   "38"
+  ],
+  "files": [
+   "products/D9d_1.jpg",
+   "products/D9d_2.jpg"
+  ],
+  "packshot_file": "products/D9d_2.jpg",
+  "checked": "2026-11-29 HTTP 200",
+  "note": "",
+  "trend": "D9 праздничная обувь"
+ }
+]
