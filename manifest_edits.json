@@ -603,5 +603,321 @@
   "checked": "2026-12-01 HTTP 200",
   "note": "",
   "group": "A exact link"
+ },
+ {
+  "code": "Y1",
+  "shop": "HISS",
+  "title": "Пальто двубортное из смесового кашемира Макс Мара елочка коричневый",
+  "color": "коричневый (ёлочка)",
+  "price": 45900,
+  "url": "https://www.hiss.store/product/palto-dvubortnoe-iz-smesovogo-kashemira-maks-mara-elochka-korichnevyy",
+  "sizes_in_stock": [
+   "one size"
+  ],
+  "files": [
+   "files/Y1_1.jpg",
+   "files/Y1_2.jpg",
+   "files/Y1_3.jpg",
+   "files/Y1_4.jpg",
+   "files/Y1_5.jpg",
+   "files/Y1_6.jpg",
+   "files/Y1_7.jpg",
+   "files/Y1_8.jpg",
+   "files/Y1_9.jpg",
+   "files/Y1_10.jpg",
+   "files/Y1_11.jpg",
+   "files/Y1_12.jpg",
+   "files/Y1_13.jpg",
+   "files/Y1_14.jpg"
+  ],
+  "packshot_file": "files/Y1_4.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "new shop hiss.store (InSales), not in her 12; one size, stock qty 1; 'Макс Мара' is the shop's style name, not the brand",
+  "group": "Y1 coat (Irina's pick)"
+ },
+ {
+  "code": "Y2",
+  "shop": "LIME",
+  "title": "Прямые джинсы с обрезанными краями",
+  "color": "винтажный синий",
+  "price": 5599,
+  "url": "https://limestore.com/ru_ru/product/33218-7073_470_432_vintaznyi_sinii",
+  "sizes_in_stock": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42",
+   "44"
+  ],
+  "files": [
+   "files/Y2_1.jpg",
+   "files/Y2_2.jpg",
+   "files/Y2_3.jpg",
+   "files/Y2_4.jpg",
+   "files/Y2_5.jpg",
+   "files/Y2_6.jpg",
+   "files/Y2_7.jpg",
+   "files/Y2_8.jpg"
+  ],
+  "packshot_file": "files/Y2_6.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "LIME sizes are EU (34–44)",
+  "group": "Y2 LIME jeans (Irina's pick)"
+ },
+ {
+  "code": "Y3",
+  "shop": "LIME",
+  "title": "Трикотажный топ с высоким воротником",
+  "color": "оливковый меланж",
+  "price": 3599,
+  "url": "https://limestore.com/ru_ru/product/36938-1067_945_324_olivkovyi_melanz",
+  "sizes_in_stock": [
+   "XS/S",
+   "M/L"
+  ],
+  "files": [
+   "files/Y3_1.jpg",
+   "files/Y3_2.jpg",
+   "files/Y3_3.jpg",
+   "files/Y3_4.jpg",
+   "files/Y3_5.jpg",
+   "files/Y3_6.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y3 LIME top (Irina's pick)"
+ },
+ {
+  "code": "Y4",
+  "shop": "AliExpress (UUII Store)",
+  "title": "Unisex Gemstones Mittens (варежки с камнями, сенсорные)",
+  "color": "",
+  "price": null,
+  "url": "https://aliexpress.ru/item/1005004837229522.html",
+  "sizes_in_stock": [],
+  "files": [
+   "files/Y4_1.jpg",
+   "files/Y4_2.jpg",
+   "files/Y4_3.jpg",
+   "files/Y4_4.jpg",
+   "files/Y4_5.jpg",
+   "files/Y4_6.jpg",
+   "files/Y4_7.jpg",
+   "files/Y4_8.jpg"
+  ],
+  "packshot_file": "files/Y4_7.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "short link resolves to aliexpress.ru/item/1005004837229522 (sku 12000030680859893), seller UUII Store (store/910953028); NOT Ushatava — no Ushatava branding on the listing; price/stock load by script, not read (needs browser)",
+  "group": "Y4 gloves (Irina's link ali.click/ouhvs14)"
+ },
+ {
+  "code": "Y5-1",
+  "shop": "PFM",
+  "title": "Ремень тонкий",
+  "color": "Черный",
+  "price": 7700,
+  "url": "https://thepfm.ru/product/remen-tonkiy",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "files/Y5-1_1.jpg",
+   "files/Y5-1_2.jpg",
+   "files/Y5-1_3.jpg",
+   "files/Y5-1_4.jpg",
+   "files/Y5-1_5.jpg",
+   "files/Y5-1_6.jpg",
+   "files/Y5-1_7.jpg",
+   "files/Y5-1_8.jpg"
+  ],
+  "packshot_file": "files/Y5-1_2.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y5 belt «Пофигизм» = PFM (pafigizm.ru redirects to thepfm.ru)"
+ },
+ {
+  "code": "Y5-2",
+  "shop": "PFM",
+  "title": "Ремень",
+  "color": "Черный",
+  "price": 8700,
+  "url": "https://thepfm.ru/product/remen-2",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "files/Y5-2_1.jpg",
+   "files/Y5-2_2.jpg",
+   "files/Y5-2_3.jpg",
+   "files/Y5-2_4.jpg",
+   "files/Y5-2_5.jpg",
+   "files/Y5-2_6.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y5 belt «Пофигизм» = PFM (pafigizm.ru redirects to thepfm.ru)"
+ },
+ {
+  "code": "Y5-3",
+  "shop": "PFM",
+  "title": "Ремень",
+  "color": "Коричневый",
+  "price": 8700,
+  "url": "https://thepfm.ru/product/remen",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "files/Y5-3_1.jpg",
+   "files/Y5-3_2.jpg",
+   "files/Y5-3_3.jpg",
+   "files/Y5-3_4.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y5 belt «Пофигизм» = PFM (pafigizm.ru redirects to thepfm.ru)"
+ },
+ {
+  "code": "Y6",
+  "shop": "BULATOVA",
+  "title": "Рубашка «Бант»",
+  "color": "Белый",
+  "price": 17000,
+  "url": "https://bulatovashirts.ru/010384",
+  "sizes_in_stock": [
+   "ONESIZE"
+  ],
+  "files": [
+   "files/Y6_1.jpg",
+   "files/Y6_2.jpg",
+   "files/Y6_3.jpg",
+   "files/Y6_4.jpg",
+   "files/Y6_5.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-01 HTTP 200",
+  "note": "stock not tracked by shop",
+  "group": "Y6 BULATOVA shirt (Irina's pick)"
+ },
+ {
+  "code": "Y7",
+  "shop": "2MOOD",
+  "title": "Джинсы прямые ST100",
+  "color": "молочный",
+  "price": 14980,
+  "url": "https://www.2moodstore.com/collection/katalog/dzhinsy_pryamye_st100_molochnogo_tsveta/",
+  "sizes_in_stock": [
+   "24/32",
+   "25/32",
+   "26/32",
+   "27/32",
+   "28/32",
+   "29/32",
+   "30/32",
+   "31/32",
+   "32/32",
+   "33/32"
+  ],
+  "files": [
+   "files/Y7_1.jpg",
+   "files/Y7_2.jpg",
+   "files/Y7_3.jpg",
+   "files/Y7_4.jpg",
+   "files/Y7_5.jpg",
+   "files/Y7_6.jpg",
+   "files/Y7_7.jpg",
+   "files/Y7_8.jpg"
+  ],
+  "packshot_file": "files/Y7_8.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "sizes waist/length; Irina 42–46 ≈ W26–28",
+  "group": "Y7 2MOOD milky straight jeans (Irina's pick)"
+ },
+ {
+  "code": "Y8-1",
+  "shop": "2MOOD",
+  "title": "Джемпер из шерсти мериноса с непсами",
+  "color": "темно-коричневый",
+  "price": 17980,
+  "url": "https://www.2moodstore.com/collection/katalog/dzhemper_s_nepsami_temno_korichnevogo_tsveta/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/Y8-1_1.jpg",
+   "files/Y8-1_2.jpg",
+   "files/Y8-1_3.jpg",
+   "files/Y8-1_4.jpg",
+   "files/Y8-1_5.jpg",
+   "files/Y8-1_6.jpg",
+   "files/Y8-1_7.jpg",
+   "files/Y8-1_8.jpg",
+   "files/Y8-1_9.jpg"
+  ],
+  "packshot_file": "files/Y8-1_9.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y8 2MOOD jumper for Y7 milky jeans"
+ },
+ {
+  "code": "Y8-2",
+  "shop": "2MOOD",
+  "title": "Пуловер из мериносовой шерсти",
+  "color": "черный",
+  "price": 14980,
+  "url": "https://www.2moodstore.com/collection/katalog/pulover_iz_merinosovoy_shersti_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/Y8-2_1.jpg",
+   "files/Y8-2_2.jpg",
+   "files/Y8-2_3.jpg",
+   "files/Y8-2_4.jpg",
+   "files/Y8-2_5.jpg",
+   "files/Y8-2_6.jpg",
+   "files/Y8-2_7.jpg"
+  ],
+  "packshot_file": "files/Y8-2_7.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y8 2MOOD jumper for Y7 milky jeans"
+ },
+ {
+  "code": "Y8-3",
+  "shop": "2MOOD",
+  "title": "Джемпер из шерсти мериноса",
+  "color": "серый",
+  "price": 15980,
+  "url": "https://www.2moodstore.com/collection/katalog/dzhemper_iz_shersti_merinosa_serogo_tsveta/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/Y8-3_1.jpg",
+   "files/Y8-3_2.jpg",
+   "files/Y8-3_3.jpg",
+   "files/Y8-3_4.jpg",
+   "files/Y8-3_5.jpg",
+   "files/Y8-3_6.jpg",
+   "files/Y8-3_7.jpg",
+   "files/Y8-3_8.jpg"
+  ],
+  "packshot_file": "files/Y8-3_8.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "Y8 2MOOD jumper for Y7 milky jeans"
  }
 ]
