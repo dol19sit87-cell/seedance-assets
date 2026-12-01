@@ -1,0 +1,104 @@
+[
+ {
+  "code": "X1",
+  "shop": "YON",
+  "title": "Платье из шифона с цветами",
+  "color": "черный",
+  "price": 21500,
+  "url": "https://yonstore.ru/new/tproduct/210791471263-plate-iz-shifona-s-tsvetami-tsvet-cherni",
+  "sizes_in_stock": [
+   "ONE SIZE"
+  ],
+  "files": [
+   "files/X1_1.jpg",
+   "files/X1_2.jpg",
+   "files/X1_3.jpg",
+   "files/X1_4.jpg",
+   "files/X1_5.jpg",
+   "files/X1_6.jpg",
+   "files/X1_7.jpg",
+   "files/X1_8.jpg",
+   "files/X1_9.jpg",
+   "files/X1_10.jpg",
+   "files/X1_11.jpg"
+  ],
+  "packshot_file": "files/X1_2.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "ONE SIZE, 6 pcs left (Tilda stock)",
+  "group": "A exact link"
+ },
+ {
+  "code": "X2",
+  "shop": "LIME",
+  "title": "Металлическая сумка",
+  "color": "золотой",
+  "price": 7999,
+  "url": "https://limestore.com/ru_ru/product/39534-5159_992_710_zolotoi",
+  "sizes_in_stock": [
+   "ЕДИНЫЙ РАЗМЕР"
+  ],
+  "files": [
+   "files/X2_1.jpg",
+   "files/X2_2.jpg",
+   "files/X2_3.jpg",
+   "files/X2_4.jpg",
+   "files/X2_5.jpg",
+   "files/X2_6.jpg",
+   "files/X2_7.jpg"
+  ],
+  "packshot_file": "files/X2_4.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "A exact link"
+ },
+ {
+  "code": "X3",
+  "shop": "LIME",
+  "title": "Шелковые босоножки на фигурной танкетке",
+  "color": "чернильный синий",
+  "price": 13999,
+  "url": "https://limestore.com/ru_ru/product/39287-4950_177_412_cernilnyi_sinii",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "files": [
+   "files/X3_1.jpg",
+   "files/X3_2.jpg",
+   "files/X3_3.jpg",
+   "files/X3_4.jpg",
+   "files/X3_5.jpg",
+   "files/X3_6.jpg",
+   "files/X3_7.jpg"
+  ],
+  "packshot_file": "files/X3_3.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "online stock: 36:0, 37:17, 38:15, 39:2, 40:14, 41:0",
+  "group": "A exact link"
+ },
+ {
+  "code": "X4",
+  "shop": "LIME",
+  "title": "Сумка с подвесками «розы»",
+  "color": "бордовый",
+  "price": 9999,
+  "url": "https://limestore.com/ru_ru/product/38960-2526_991_602_bordovyi",
+  "sizes_in_stock": [
+   "ЕДИНЫЙ РАЗМЕР"
+  ],
+  "files": [
+   "files/X4_1.jpg",
+   "files/X4_2.jpg",
+   "files/X4_3.jpg",
+   "files/X4_4.jpg",
+   "files/X4_5.jpg",
+   "files/X4_6.jpg"
+  ],
+  "packshot_file": "files/X4_3.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "A exact link"
+ }
+]
