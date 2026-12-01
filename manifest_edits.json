@@ -690,29 +690,6 @@
   "group": "Y3 LIME top (Irina's pick)"
  },
  {
-  "code": "Y4",
-  "shop": "AliExpress (UUII Store)",
-  "title": "Unisex Gemstones Mittens (варежки с камнями, сенсорные)",
-  "color": "",
-  "price": null,
-  "url": "https://aliexpress.ru/item/1005004837229522.html",
-  "sizes_in_stock": [],
-  "files": [
-   "files/Y4_1.jpg",
-   "files/Y4_2.jpg",
-   "files/Y4_3.jpg",
-   "files/Y4_4.jpg",
-   "files/Y4_5.jpg",
-   "files/Y4_6.jpg",
-   "files/Y4_7.jpg",
-   "files/Y4_8.jpg"
-  ],
-  "packshot_file": "files/Y4_7.jpg",
-  "checked": "2026-12-01 HTTP 200",
-  "note": "short link resolves to aliexpress.ru/item/1005004837229522 (sku 12000030680859893), seller UUII Store (store/910953028); NOT Ushatava — no Ushatava branding on the listing; price/stock load by script, not read (needs browser)",
-  "group": "Y4 gloves (Irina's link ali.click/ouhvs14)"
- },
- {
   "code": "Y5-1",
   "shop": "PFM",
   "title": "Ремень тонкий",
