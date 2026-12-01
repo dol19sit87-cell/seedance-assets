@@ -919,5 +919,28 @@
   "checked": "2026-12-01 HTTP 200",
   "note": "",
   "group": "Y8 2MOOD jumper for Y7 milky jeans"
+ },
+ {
+  "code": "Y9",
+  "shop": "Ushatava",
+  "title": "Укороченные перчатки в клетку",
+  "color": "жёлтая клетка",
+  "price": 18900,
+  "url": "https://www.ushatava.ru/store/w/aksessuary/ukorochennye-perchatki-zheltaya-kletka-82602/",
+  "sizes_in_stock": [
+   "6.5",
+   "7",
+   "7.5",
+   "8"
+  ],
+  "files": [
+   "files/Y9_1.jpg",
+   "files/Y9_2.jpg",
+   "files/Y9_3.jpg"
+  ],
+  "packshot_file": "files/Y9_1.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "Irina's pick (Ushatava, official site); glove sizes by palm girth 6.5=18 cm, 7=19, 7.5=20.5, 8=22",
+  "group": "Y9 Ushatava cropped gloves (Irina's pick)"
  }
 ]
