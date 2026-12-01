@@ -1,5 +1,508 @@
 [
  {
+  "code": "C1-1",
+  "shop": "2MOOD",
+  "title": "Шуба короткая из искусственного меха",
+  "color": "коричневый",
+  "price": 28980,
+  "url": "https://www.2moodstore.com/collection/katalog/shuba_korotkaya_iz_iskusstvennogo_mekha_yantarnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C1-1_1.jpg",
+   "files/C1-1_2.jpg",
+   "files/C1-1_3.jpg",
+   "files/C1-1_4.jpg",
+   "files/C1-1_5.jpg",
+   "files/C1-1_6.jpg",
+   "files/C1-1_7.jpg",
+   "files/C1-1_8.jpg",
+   "files/C1-1_9.jpg"
+  ],
+  "packshot_file": "files/C1-1_9.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "shop does not say 'llama': long silky pile faux fur",
+  "group": "C1 llama-look faux fur coat"
+ },
+ {
+  "code": "C1-2",
+  "shop": "LIME",
+  "title": "Укороченная шуба из объемного меха",
+  "color": "молочный",
+  "price": 15999,
+  "url": "https://limestore.com/ru_ru/product/36312-8252_024_120_molocnyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/C1-2_1.jpg",
+   "files/C1-2_2.jpg",
+   "files/C1-2_3.jpg",
+   "files/C1-2_4.jpg",
+   "files/C1-2_5.jpg",
+   "files/C1-2_6.jpg",
+   "files/C1-2_7.jpg",
+   "files/C1-2_8.jpg"
+  ],
+  "packshot_file": "files/C1-2_6.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "shop does not say 'llama': long dense pile",
+  "group": "C1 llama-look faux fur coat"
+ },
+ {
+  "code": "C1-3",
+  "shop": "LIME",
+  "title": "Длинная шуба из объемного меха",
+  "color": "охра",
+  "price": 17999,
+  "url": "https://limestore.com/ru_ru/product/35411-9836_195_721_oxra",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C1-3_1.jpg",
+   "files/C1-3_2.jpg",
+   "files/C1-3_3.jpg",
+   "files/C1-3_4.jpg",
+   "files/C1-3_5.jpg",
+   "files/C1-3_6.jpg"
+  ],
+  "packshot_file": "files/C1-3_4.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "shop does not say 'llama': voluminous dense pile, long; looks more fox-like than llama",
+  "group": "C1 llama-look faux fur coat"
+ },
+ {
+  "code": "C2-1a",
+  "shop": "2MOOD",
+  "title": "Жакет вязаный с люрексом",
+  "color": "черный",
+  "price": 22980,
+  "url": "https://www.2moodstore.com/collection/katalog/zhaket_vyazanyy_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C2-1a_1.jpg",
+   "files/C2-1a_2.jpg",
+   "files/C2-1a_3.jpg",
+   "files/C2-1a_4.jpg",
+   "files/C2-1a_5.jpg",
+   "files/C2-1a_6.jpg",
+   "files/C2-1a_7.jpg",
+   "files/C2-1a_8.jpg"
+  ],
+  "packshot_file": "files/C2-1a_8.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 1 (black lurex)",
+  "piece": "jacket"
+ },
+ {
+  "code": "C2-1b",
+  "shop": "2MOOD",
+  "title": "Юбка вязаная с люрексом",
+  "color": "черный",
+  "price": 18980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_vyazanaya_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "files/C2-1b_1.jpg",
+   "files/C2-1b_2.jpg",
+   "files/C2-1b_3.jpg",
+   "files/C2-1b_4.jpg",
+   "files/C2-1b_5.jpg",
+   "files/C2-1b_6.jpg",
+   "files/C2-1b_7.jpg",
+   "files/C2-1b_8.jpg",
+   "files/C2-1b_9.jpg"
+  ],
+  "packshot_file": "files/C2-1b_9.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 1 (black lurex)",
+  "piece": "skirt"
+ },
+ {
+  "code": "C2-2a",
+  "shop": "2MOOD",
+  "title": "Жакет вязаный с люрексом",
+  "color": "молочный",
+  "price": 22980,
+  "url": "https://www.2moodstore.com/collection/katalog/zhaket_vyazanyy_molochnogo_tsveta/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "files/C2-2a_1.jpg",
+   "files/C2-2a_2.jpg",
+   "files/C2-2a_3.jpg",
+   "files/C2-2a_4.jpg",
+   "files/C2-2a_5.jpg",
+   "files/C2-2a_6.jpg",
+   "files/C2-2a_7.jpg",
+   "files/C2-2a_8.jpg"
+  ],
+  "packshot_file": "files/C2-2a_8.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 2 (milk lurex)",
+  "piece": "jacket"
+ },
+ {
+  "code": "C2-2b",
+  "shop": "2MOOD",
+  "title": "Юбка вязаная с люрексом",
+  "color": "молочный",
+  "price": 18980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_vyazanaya_molochnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C2-2b_1.jpg",
+   "files/C2-2b_2.jpg",
+   "files/C2-2b_3.jpg",
+   "files/C2-2b_4.jpg",
+   "files/C2-2b_5.jpg",
+   "files/C2-2b_6.jpg",
+   "files/C2-2b_7.jpg",
+   "files/C2-2b_8.jpg"
+  ],
+  "packshot_file": "files/C2-2b_8.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 2 (milk lurex)",
+  "piece": "skirt"
+ },
+ {
+  "code": "C2-3a",
+  "shop": "2MOOD",
+  "title": "Кардиган из ангоры с подплечниками",
+  "color": "молочный",
+  "price": 16980,
+  "url": "https://www.2moodstore.com/collection/katalog/kardigan_iz_angory_s_kruglym_gorlom_molochnogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C2-3a_1.jpg",
+   "files/C2-3a_2.jpg",
+   "files/C2-3a_3.jpg",
+   "files/C2-3a_4.jpg",
+   "files/C2-3a_5.jpg",
+   "files/C2-3a_6.jpg",
+   "files/C2-3a_7.jpg"
+  ],
+  "packshot_file": "files/C2-3a_7.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 3 (milk angora)",
+  "piece": "cardigan"
+ },
+ {
+  "code": "C2-3b",
+  "shop": "2MOOD",
+  "title": "Юбка миди из ангоры",
+  "color": "молочный",
+  "price": 16980,
+  "url": "https://www.2moodstore.com/collection/katalog/yubka_midi_s_razrezom_molochnogo_tsveta_3/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C2-3b_1.jpg",
+   "files/C2-3b_2.jpg",
+   "files/C2-3b_3.jpg",
+   "files/C2-3b_4.jpg",
+   "files/C2-3b_5.jpg",
+   "files/C2-3b_6.jpg",
+   "files/C2-3b_7.jpg",
+   "files/C2-3b_8.jpg",
+   "files/C2-3b_9.jpg"
+  ],
+  "packshot_file": "files/C2-3b_9.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C2 2MOOD knit suit 3 (milk angora)",
+  "piece": "skirt"
+ },
+ {
+  "code": "C2-4",
+  "shop": "YON",
+  "title": "Вязаный костюм. Цвет: черный",
+  "color": "",
+  "price": 11250,
+  "url": "https://yonstore.ru/new/tproduct/793314289803-vyazanii-kostyum-tsvet-chernii",
+  "sizes_in_stock": [
+   "ONE SIZE"
+  ],
+  "files": [
+   "files/C2-4_1.jpg",
+   "files/C2-4_2.jpg",
+   "files/C2-4_3.jpg",
+   "files/C2-4_4.jpg",
+   "files/C2-4_5.jpg",
+   "files/C2-4_6.jpg"
+  ],
+  "packshot_file": "files/C2-4_1.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "one product = full suit",
+  "group": "C2 extra: YON knit suit (not 2MOOD)"
+ },
+ {
+  "code": "C3-B1",
+  "shop": "LIME",
+  "title": "Жокейские сапоги из телячьей кожи",
+  "color": "черный",
+  "price": 17999,
+  "url": "https://limestore.com/ru_ru/product/14138_0550_093-cernyi",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/C3-B1_1.jpg",
+   "files/C3-B1_2.jpg",
+   "files/C3-B1_3.jpg",
+   "files/C3-B1_4.jpg",
+   "files/C3-B1_5.jpg",
+   "files/C3-B1_6.jpg",
+   "files/C3-B1_7.jpg",
+   "files/C3-B1_8.jpg"
+  ],
+  "packshot_file": "files/C3-B1_4.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "jockey boots, calf leather",
+  "group": "C3 tall boots"
+ },
+ {
+  "code": "C3-B2",
+  "shop": "WYSH",
+  "title": "Черные кожаные сапоги",
+  "color": "",
+  "price": 12742,
+  "url": "https://wysh-brand.com/product/chernye-kozhanye-sapogi-16-001-04",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39"
+  ],
+  "files": [
+   "files/C3-B2_1.jpg",
+   "files/C3-B2_2.jpg",
+   "files/C3-B2_3.jpg",
+   "files/C3-B2_4.jpg",
+   "files/C3-B2_5.jpg",
+   "files/C3-B2_6.jpg",
+   "files/C3-B2_7.jpg"
+  ],
+  "packshot_file": "files/C3-B2_1.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C3 tall boots"
+ },
+ {
+  "code": "C3-B3",
+  "shop": "WYSH",
+  "title": "Черные ботфорты с металлическим мысом",
+  "color": "черный",
+  "price": 9743,
+  "url": "https://wysh-brand.com/product/chernye-botforty-s-metallicheskim-mysom",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39"
+  ],
+  "files": [
+   "files/C3-B3_1.jpg",
+   "files/C3-B3_2.jpg",
+   "files/C3-B3_3.jpg",
+   "files/C3-B3_4.jpg",
+   "files/C3-B3_5.jpg",
+   "files/C3-B3_6.jpg"
+  ],
+  "packshot_file": "files/C3-B3_1.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "over-the-knee",
+  "group": "C3 tall boots"
+ },
+ {
+  "code": "C3-S1",
+  "shop": "LIME",
+  "title": "Базовая рубашка из хлопка",
+  "color": "белый",
+  "price": 2999,
+  "url": "https://limestore.com/ru_ru/product/12948_9569_088-belyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/C3-S1_1.jpg",
+   "files/C3-S1_2.jpg",
+   "files/C3-S1_3.jpg",
+   "files/C3-S1_4.jpg",
+   "files/C3-S1_5.jpg",
+   "files/C3-S1_6.jpg",
+   "files/C3-S1_7.jpg"
+  ],
+  "packshot_file": "files/C3-S1_4.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "basic cotton shirt",
+  "group": "C3 classic shirt"
+ },
+ {
+  "code": "C3-S2",
+  "shop": "LIME",
+  "title": "Приталенная рубашка из хлопка",
+  "color": "белый",
+  "price": 5599,
+  "url": "https://limestore.com/ru_ru/product/39272-5172_904_110_belyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/C3-S2_1.jpg",
+   "files/C3-S2_2.jpg",
+   "files/C3-S2_3.jpg"
+  ],
+  "packshot_file": "files/C3-S2_1.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "",
+  "group": "C3 classic shirt"
+ },
+ {
+  "code": "C3-S3",
+  "shop": "LIME",
+  "title": "Хлопковая рубашка с подплечниками",
+  "color": "белый",
+  "price": 6999,
+  "url": "https://limestore.com/ru_ru/product/37357-3631_134_110_belyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/C3-S3_1.jpg",
+   "files/C3-S3_2.jpg",
+   "files/C3-S3_3.jpg",
+   "files/C3-S3_4.jpg",
+   "files/C3-S3_5.jpg",
+   "files/C3-S3_6.jpg",
+   "files/C3-S3_7.jpg",
+   "files/C3-S3_8.jpg",
+   "files/C3-S3_9.jpg"
+  ],
+  "packshot_file": "files/C3-S3_6.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "with shoulder pads",
+  "group": "C3 classic shirt"
+ },
+ {
+  "code": "C3-T1",
+  "shop": "PFM",
+  "title": "Брюки костюмные со стрелками",
+  "color": "Черный",
+  "price": 13900,
+  "url": "https://thepfm.ru/product/bryuki-kostyumnye-so-strelkami",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "files/C3-T1_1.jpg",
+   "files/C3-T1_2.jpg",
+   "files/C3-T1_3.jpg",
+   "files/C3-T1_4.jpg",
+   "files/C3-T1_5.jpg",
+   "files/C3-T1_6.jpg",
+   "files/C3-T1_7.jpg",
+   "files/C3-T1_8.jpg",
+   "files/C3-T1_9.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-01 HTTP 200",
+  "note": "wide-leg suit trousers rather than strictly straight; no packshot on site",
+  "group": "C3 black straight trousers"
+ },
+ {
+  "code": "C3-T2",
+  "shop": "LIME",
+  "title": "Прямые брюки из бархата",
+  "color": "черный",
+  "price": 5999,
+  "url": "https://limestore.com/ru_ru/product/38305-4124_723_001_cernyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/C3-T2_1.jpg",
+   "files/C3-T2_2.jpg",
+   "files/C3-T2_3.jpg"
+  ],
+  "packshot_file": "files/C3-T2_2.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "velvet",
+  "group": "C3 black straight trousers"
+ },
+ {
+  "code": "C3-T3",
+  "shop": "2MOOD",
+  "title": "Брюки из шерсти с кашемиром",
+  "color": "черный",
+  "price": 19980,
+  "url": "https://www.2moodstore.com/collection/katalog/bryuki_pryamye_s_dobavleniem_kashemira_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/C3-T3_1.jpg",
+   "files/C3-T3_2.jpg",
+   "files/C3-T3_3.jpg",
+   "files/C3-T3_4.jpg",
+   "files/C3-T3_5.jpg",
+   "files/C3-T3_6.jpg",
+   "files/C3-T3_7.jpg"
+  ],
+  "packshot_file": "files/C3-T3_7.jpg",
+  "checked": "2026-12-01 HTTP 200",
+  "note": "wool + cashmere, straight",
+  "group": "C3 black straight trousers"
+ },
+ {
   "code": "X1",
   "shop": "YON",
   "title": "Платье из шифона с цветами",
