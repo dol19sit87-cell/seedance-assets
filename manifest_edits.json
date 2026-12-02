@@ -919,5 +919,166 @@
   "checked": "2026-12-01 HTTP 200",
   "note": "Irina's pick (Ushatava, official site); glove sizes by palm girth 6.5=18 cm, 7=19, 7.5=20.5, 8=22",
   "group": "Y9 Ushatava cropped gloves (Irina's pick)"
+ },
+ {
+  "code": "Z1",
+  "shop": "ekonika.ru",
+  "title": "Женские демисезонные сапоги EKONIKA EN01159CN-24-black-26W",
+  "color": "черный",
+  "price": 27990,
+  "url": "https://ekonika.ru/product/en01159cn24black26w",
+  "sizes_in_stock": [],
+  "files": [
+   "files/Z1_1.jpg",
+   "files/Z1_2.jpg",
+   "files/Z1_3.jpg",
+   "files/Z1_4.jpg",
+   "files/Z1_5.jpg",
+   "files/Z1_6.jpg",
+   "files/Z1_7.jpg"
+  ],
+  "packshot_file": "files/Z1_1.jpg",
+  "checked": "2026-12-02 browser read (curl HTTP 401 = Qrator bot wall)",
+  "note": "NOT AVAILABLE ONLINE 02.12: sizes 35–40 'Подписаться' (out of stock), 41 'Только в рознице' (retail stores only). New shop EKONIKA, not in her 12. Page is behind Qrator bot protection (curl 401); read in a normal browser 02.12.",
+  "group": "Z1 Ekonika tall boots (Irina's pick)"
+ },
+ {
+  "code": "Z2",
+  "shop": "limestore.com",
+  "title": "Балетки из овечьей кожи на овчине",
+  "color": "черный",
+  "price": 13999,
+  "url": "https://limestore.com/ru_ru/product/37649-2060_544_001_cernyi",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/Z2_1.jpg",
+   "files/Z2_2.jpg",
+   "files/Z2_3.jpg",
+   "files/Z2_4.jpg",
+   "files/Z2_5.jpg",
+   "files/Z2_6.jpg",
+   "files/Z2_7.jpg",
+   "files/Z2_8.jpg",
+   "files/Z2_9.jpg"
+  ],
+  "packshot_file": "files/Z2_5.jpg",
+  "checked": "2026-12-02 HTTP 200",
+  "note": "item is sheepskin-lined ballet flats, not boots; LIME sizes EU; Irina 37–39 in stock",
+  "group": "Z2 LIME (Irina's pick; brief said boots)"
+ },
+ {
+  "code": "Z3",
+  "shop": "limestore.com",
+  "title": "Ботильоны из овечьей кожи на каблуке",
+  "color": "черный",
+  "price": 16999,
+  "url": "https://limestore.com/ru_ru/product/38360-3799_210_001_cernyi",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/Z3_1.jpg",
+   "files/Z3_2.jpg",
+   "files/Z3_3.jpg",
+   "files/Z3_4.jpg",
+   "files/Z3_5.jpg",
+   "files/Z3_6.jpg",
+   "files/Z3_7.jpg"
+  ],
+  "packshot_file": "files/Z3_3.jpg",
+  "checked": "2026-12-02 HTTP 200",
+  "note": "LIME sizes EU; Irina 37–39 in stock",
+  "group": "Z3 LIME ankle boots (Irina's pick)"
+ },
+ {
+  "code": "Z4",
+  "shop": "2moodstore.com",
+  "title": "Свитер с широким воротником-стойкой",
+  "color": "синий",
+  "price": 17980,
+  "url": "https://www.2moodstore.com/collection/katalog/sviter_s_shirokim_vorotnikom_stoykoy_sinego_tsveta/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/Z4_1.jpg",
+   "files/Z4_2.jpg",
+   "files/Z4_3.jpg",
+   "files/Z4_4.jpg",
+   "files/Z4_5.jpg",
+   "files/Z4_6.jpg",
+   "files/Z4_7.jpg"
+  ],
+  "packshot_file": "files/Z4_7.jpg",
+  "checked": "2026-12-02 HTTP 200",
+  "note": "",
+  "group": "Z4 2MOOD sweater (Irina's pick)"
+ },
+ {
+  "code": "Z5",
+  "shop": "2moodstore.com",
+  "title": "Брюки прямые из кашемира",
+  "color": "серый",
+  "price": 32980,
+  "url": "https://www.2moodstore.com/collection/katalog/bryuki_iz_kashemira_serogo_tsveta_/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/Z5_1.jpg",
+   "files/Z5_2.jpg",
+   "files/Z5_3.jpg",
+   "files/Z5_4.jpg",
+   "files/Z5_5.jpg",
+   "files/Z5_6.jpg",
+   "files/Z5_7.jpg"
+  ],
+  "packshot_file": "files/Z5_7.jpg",
+  "checked": "2026-12-02 HTTP 200",
+  "note": "",
+  "group": "Z5 2MOOD cashmere trousers (Irina's pick)"
+ },
+ {
+  "code": "Z6",
+  "shop": "2moodstore.com",
+  "title": "Топ из кашемира",
+  "color": "серый",
+  "price": 19980,
+  "url": "https://www.2moodstore.com/collection/katalog/top_iz_kashemira_serogo_tsveta/",
+  "sizes_in_stock": [
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/Z6_1.jpg",
+   "files/Z6_2.jpg",
+   "files/Z6_3.jpg",
+   "files/Z6_4.jpg",
+   "files/Z6_5.jpg",
+   "files/Z6_6.jpg",
+   "files/Z6_7.jpg",
+   "files/Z6_8.jpg"
+  ],
+  "packshot_file": "files/Z6_8.jpg",
+  "checked": "2026-12-02 HTTP 200",
+  "note": "",
+  "group": "Z6 2MOOD cashmere top (Irina's pick)"
  }
 ]
