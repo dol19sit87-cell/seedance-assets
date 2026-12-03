@@ -503,6 +503,120 @@
   "group": "C3 black straight trousers"
  },
  {
+  "code": "E26P",
+  "shop": "bulatovashirts.ru",
+  "title": "Жакет бархат классика",
+  "color": "Чёрный",
+  "price": 30000,
+  "url": "https://bulatovashirts.ru/010532",
+  "sizes_in_stock": [
+   "S/M",
+   "L/XL"
+  ],
+  "files": [
+   "files/E26P_1.jpg",
+   "files/E26P_2.jpg",
+   "files/E26P_3.jpg",
+   "files/E26P_4.jpg",
+   "files/E26P_5.jpg",
+   "files/E26P_6.jpg",
+   "files/E26P_7.jpg",
+   "files/E26P_8.jpg",
+   "files/E26P_9.jpg",
+   "files/E26P_10.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-03 HTTP 200",
+  "note": "stock not tracked by shop; ALL page images pushed; every image shows a model (no flat-lay/ghost/packshot on the shop page, checked 03.12)",
+  "group": "E26P BULATOVA velvet jacket, item only (no person) wanted",
+  "noperson": {
+   "files/E26P_1.jpg": false,
+   "files/E26P_2.jpg": false,
+   "files/E26P_3.jpg": false,
+   "files/E26P_4.jpg": false,
+   "files/E26P_5.jpg": false,
+   "files/E26P_6.jpg": false,
+   "files/E26P_7.jpg": false,
+   "files/E26P_8.jpg": false,
+   "files/E26P_9.jpg": false,
+   "files/E26P_10.jpg": false
+  }
+ },
+ {
+  "code": "J1",
+  "shop": "limestore.com",
+  "title": "Серьги-кольца с кристаллами",
+  "color": "серебряный",
+  "price": 2599,
+  "url": "https://limestore.com/ru_ru/product/39088-4843_958_040_serebrianyi",
+  "sizes_in_stock": [
+   "ЕДИНЫЙ РАЗМЕР"
+  ],
+  "files": [
+   "files/J1_1.jpg",
+   "files/J1_2.jpg",
+   "files/J1_3.jpg",
+   "files/J1_4.jpg",
+   "files/J1_5.jpg",
+   "files/J1_6.jpg"
+  ],
+  "packshot_file": "files/J1_5.jpg",
+  "checked": "2026-12-03 HTTP 200",
+  "note": "",
+  "group": "J1 LIME silver jewellery (Irina's pick)"
+ },
+ {
+  "code": "J2",
+  "shop": "2moodstore.com",
+  "title": "Брюки со штрипками",
+  "color": "черный",
+  "price": 19980,
+  "url": "https://www.2moodstore.com/collection/katalog/bryuki_so_shtripkami_chernogo_tsveta_1/",
+  "sizes_in_stock": [
+   "S"
+  ],
+  "files": [
+   "files/J2_1.jpg",
+   "files/J2_2.jpg",
+   "files/J2_3.jpg",
+   "files/J2_4.jpg",
+   "files/J2_5.jpg",
+   "files/J2_6.jpg",
+   "files/J2_7.jpg",
+   "files/J2_8.jpg"
+  ],
+  "packshot_file": "files/J2_8.jpg",
+  "checked": "2026-12-03 HTTP 200",
+  "note": "Irina's sizes: only S in stock",
+  "group": "J2 2MOOD stirrup trousers (Irina's pick)"
+ },
+ {
+  "code": "J3",
+  "shop": "2moodstore.com",
+  "title": "Водолазка тонкая в рубчик",
+  "color": "черный",
+  "price": 14980,
+  "url": "https://www.2moodstore.com/collection/katalog/vodolazka_tonkaya_v_rubchik_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "XS",
+   "L"
+  ],
+  "files": [
+   "files/J3_1.jpg",
+   "files/J3_2.jpg",
+   "files/J3_3.jpg",
+   "files/J3_4.jpg",
+   "files/J3_5.jpg",
+   "files/J3_6.jpg",
+   "files/J3_7.jpg",
+   "files/J3_8.jpg"
+  ],
+  "packshot_file": "files/J3_8.jpg",
+  "checked": "2026-12-03 HTTP 200",
+  "note": "Irina's sizes S/M OUT OF STOCK online 03.12; only XS and L",
+  "group": "J3 2MOOD fine rib turtleneck (Irina's pick)"
+ },
+ {
   "code": "X1",
   "shop": "YON",
   "title": "Платье из шифона с цветами",
@@ -779,6 +893,35 @@
   "checked": "2026-12-01 HTTP 200",
   "note": "stock not tracked by shop",
   "group": "Y6 BULATOVA shirt (Irina's pick)"
+ },
+ {
+  "code": "Y6P",
+  "shop": "bulatovashirts.ru",
+  "title": "Рубашка «Бант»",
+  "color": "Белый",
+  "price": 17000,
+  "url": "https://bulatovashirts.ru/010384",
+  "sizes_in_stock": [
+   "ONESIZE"
+  ],
+  "files": [
+   "files/Y6P_1.jpg",
+   "files/Y6P_2.jpg",
+   "files/Y6P_3.jpg",
+   "files/Y6P_4.jpg",
+   "files/Y6P_5.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-03 HTTP 200",
+  "note": "stock not tracked by shop; ALL page images pushed; every image shows a model (no flat-lay/ghost/packshot on the shop page, checked 03.12)",
+  "group": "Y6P BULATOVA shirt, item only (no person) wanted",
+  "noperson": {
+   "files/Y6P_1.jpg": false,
+   "files/Y6P_2.jpg": false,
+   "files/Y6P_3.jpg": false,
+   "files/Y6P_4.jpg": false,
+   "files/Y6P_5.jpg": false
+  }
  },
  {
   "code": "Y7",
