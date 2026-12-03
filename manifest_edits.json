@@ -503,6 +503,30 @@
   "group": "C3 black straight trousers"
  },
  {
+  "code": "E26C",
+  "shop": "bulatovashirts.ru",
+  "title": "Жакет бархат классика — вырезка (только вещь)",
+  "color": "Чёрный",
+  "price": 30000,
+  "url": "https://bulatovashirts.ru/010532",
+  "sizes_in_stock": [
+   "S/M",
+   "L/XL"
+  ],
+  "files": [
+   "files/E26C_1.jpg",
+   "files/E26C_2.jpg"
+  ],
+  "packshot_file": "files/E26C_1.jpg",
+  "noperson": {
+   "files/E26C_1.jpg": true,
+   "files/E26C_2.jpg": true
+  },
+  "checked": "2026-12-03 generated",
+  "generated": true,
+  "note": "AI cut-out (free Codex gpt-image), source files/E26P_6.jpg cropped to the item; _1 ghost mannequin on white, _2 flat-lay on light warm; 1200x1600 (3:4). Prompts in the Mac work folder edits/j/cut/. The gold button in the source sits at the jacket edge/cummerbund line; kept on the jacket as requested."
+ },
+ {
   "code": "E26P",
   "shop": "bulatovashirts.ru",
   "title": "Жакет бархат классика",
@@ -893,6 +917,29 @@
   "checked": "2026-12-01 HTTP 200",
   "note": "stock not tracked by shop",
   "group": "Y6 BULATOVA shirt (Irina's pick)"
+ },
+ {
+  "code": "Y6C",
+  "shop": "bulatovashirts.ru",
+  "title": "Рубашка «Бант» — вырезка (только вещь)",
+  "color": "Белый",
+  "price": 17000,
+  "url": "https://bulatovashirts.ru/010384",
+  "sizes_in_stock": [
+   "ONESIZE"
+  ],
+  "files": [
+   "files/Y6C_1.jpg",
+   "files/Y6C_2.jpg"
+  ],
+  "packshot_file": "files/Y6C_1.jpg",
+  "noperson": {
+   "files/Y6C_1.jpg": true,
+   "files/Y6C_2.jpg": true
+  },
+  "checked": "2026-12-03 generated",
+  "generated": true,
+  "note": "AI cut-out (free Codex gpt-image), source files/Y6P_4.jpg cropped to the item; _1 ghost mannequin on white, _2 flat-lay on light warm; 1200x1600 (3:4). Prompts in the Mac work folder edits/j/cut/."
  },
  {
   "code": "Y6P",
