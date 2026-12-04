@@ -1,0 +1,498 @@
+[
+ {
+  "code": "N01",
+  "shop": "PFM",
+  "title": "Юбка из пушистого трикотажа",
+  "color": "Коричневый",
+  "price": 8500,
+  "url": "https://thepfm.ru/product/yubka-iz-pushistogo-trikotazha",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "files/N01_1.jpg",
+   "files/N01_2.jpg",
+   "files/N01_3.jpg",
+   "files/N01_4.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "No image without a person on the page; packshot_file null."
+ },
+ {
+  "code": "N02",
+  "shop": "limestore.com",
+  "title": "Серьги с кристаллами",
+  "color": "золотой",
+  "price": 1999,
+  "url": "https://limestore.com/ru_ru/product/38926-4709_670_710_zolotoi",
+  "sizes_in_stock": [
+   "ЕДИНЫЙ РАЗМЕР"
+  ],
+  "files": [
+   "files/N02_1.jpg",
+   "files/N02_2.jpg",
+   "files/N02_3.jpg",
+   "files/N02_4.jpg",
+   "files/N02_5.jpg",
+   "files/N02_6.jpg"
+  ],
+  "packshot_file": "files/N02_3.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N03",
+  "shop": "limestore.com",
+  "title": "Ботильоны из овечьей кожи",
+  "color": "бордовый",
+  "price": 16999,
+  "url": "https://limestore.com/ru_ru/product/40529-7768_869_602_bordovyi",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N03_1.jpg",
+   "files/N03_2.jpg",
+   "files/N03_3.jpg",
+   "files/N03_4.jpg",
+   "files/N03_5.jpg",
+   "files/N03_6.jpg",
+   "files/N03_7.jpg",
+   "files/N03_8.jpg"
+  ],
+  "packshot_file": "files/N03_4.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N04",
+  "shop": "LOVE REPUBLIC",
+  "title": "Топ из атласного жаккарда с баской",
+  "color": "молочный",
+  "price": 8999,
+  "url": "https://loverepublic.ru/catalog/odezhda/topy/338221/",
+  "sizes_in_stock": [
+   "46",
+   "44",
+   "42",
+   "40"
+  ],
+  "files": [
+   "files/N04_1.jpg",
+   "files/N04_2.jpg",
+   "files/N04_3.jpg",
+   "files/N04_4.jpg",
+   "files/N04_5.jpg",
+   "files/N04_6.jpg"
+  ],
+  "packshot_file": "files/N04_5.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N05",
+  "shop": "LOVE REPUBLIC",
+  "title": "Свободные джинсы с перьями",
+  "color": "голубой индиго",
+  "price": 11999,
+  "url": "https://loverepublic.ru/catalog/odezhda/dzhinsy/335757/",
+  "sizes_in_stock": [
+   "40"
+  ],
+  "files": [
+   "files/N05_1.jpg",
+   "files/N05_2.jpg",
+   "files/N05_3.jpg",
+   "files/N05_4.jpg",
+   "files/N05_5.jpg",
+   "files/N05_6.jpg",
+   "files/N05_7.jpg",
+   "files/N05_8.jpg",
+   "files/N05_9.jpg",
+   "files/N05_10.jpg"
+  ],
+  "packshot_file": "files/N05_5.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N06",
+  "shop": "EKONIKA",
+  "title": "Женские туфли EKONIKA PREMIUM PM01996CN-03-zebra-27S",
+  "color": "зебра",
+  "price": 29990,
+  "url": "https://ekonika.ru/product/pm01996cn03zebra27s",
+  "sizes_in_stock": [
+   "39"
+  ],
+  "files": [
+   "files/N06_1.jpg",
+   "files/N06_2.jpg",
+   "files/N06_3.jpg",
+   "files/N06_4.jpg",
+   "files/N06_5.jpg",
+   "files/N06_6.jpg",
+   "files/N06_7.jpg",
+   "files/N06_8.jpg",
+   "files/N06_9.jpg",
+   "files/N06_10.jpg"
+  ],
+  "packshot_file": "files/N06_1.jpg",
+  "checked": "2026-12-04 HTTP 401",
+  "note": "online only 39 (limited) and 41 (last pair); 35-38.5, 39.5, 40 retail only. Read via browser pane (Qrator)."
+ },
+ {
+  "code": "N07",
+  "shop": "EKONIKA",
+  "title": "Женские босоножки EKONIKA EN01331CN-07-black-27S",
+  "color": "черный",
+  "price": 19990,
+  "url": "https://ekonika.ru/product/en01331cn07black27s",
+  "sizes_in_stock": [
+   "37",
+   "37.5",
+   "38",
+   "38.5",
+   "39"
+  ],
+  "files": [
+   "files/N07_1.jpg",
+   "files/N07_2.jpg",
+   "files/N07_3.jpg",
+   "files/N07_4.jpg",
+   "files/N07_5.jpg",
+   "files/N07_6.jpg",
+   "files/N07_7.jpg",
+   "files/N07_8.jpg",
+   "files/N07_9.jpg",
+   "files/N07_10.jpg",
+   "files/N07_11.jpg"
+  ],
+  "packshot_file": "files/N07_1.jpg",
+  "checked": "2026-12-04 HTTP 401",
+  "note": "online 35-41 (34 retail only; 39.5 limited). Read via browser pane (Qrator)."
+ },
+ {
+  "code": "N08",
+  "shop": "Lamoda",
+  "title": "",
+  "color": "",
+  "price": null,
+  "url": "https://www.lamoda.ru/p/MP002XW1OHSQ/",
+  "sizes_in_stock": [],
+  "files": [],
+  "packshot_file": null,
+  "checked": "2026-12-04 FAILED",
+  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+ },
+ {
+  "code": "N09",
+  "shop": "Lamoda",
+  "title": "",
+  "color": "",
+  "price": null,
+  "url": "https://www.lamoda.ru/p/MP002XW1QVGO/",
+  "sizes_in_stock": [],
+  "files": [],
+  "packshot_file": null,
+  "checked": "2026-12-04 FAILED",
+  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+ },
+ {
+  "code": "N10",
+  "shop": "1811 Eighteen One One",
+  "title": "Костюм: жакет с баской и брюки широкие в пол",
+  "color": "Черный",
+  "price": 47980,
+  "url": "https://1811stores.com/catalog/kostyumy/kostyum-zhaket-s-baskoy-i-bryuki-shirokie-v-pol/",
+  "sizes_in_stock": [
+   "40",
+   "42",
+   "44",
+   "46",
+   "48"
+  ],
+  "files": [
+   "files/N10_1.jpg",
+   "files/N10_2.jpg",
+   "files/N10_3.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "1811 serves max ~big_ size (small images) No image without a person on the page; packshot_file null."
+ },
+ {
+  "code": "N11",
+  "shop": "2moodstore.com",
+  "title": "Бархатный клатч с кисточкой",
+  "color": "черный",
+  "price": 6980,
+  "url": "https://www.2moodstore.com/collection/katalog/barkhatnyy_klatch_s_kistochkoy_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "OS"
+  ],
+  "files": [
+   "files/N11_1.jpg",
+   "files/N11_2.jpg",
+   "files/N11_3.jpg",
+   "files/N11_4.jpg",
+   "files/N11_5.jpg",
+   "files/N11_6.jpg",
+   "files/N11_7.jpg",
+   "files/N11_8.jpg",
+   "files/N11_9.jpg"
+  ],
+  "packshot_file": "files/N11_1.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": "one size (OS); stock not shown as size list"
+ },
+ {
+  "code": "N12",
+  "shop": "PFM",
+  "title": "Платье макси с воланом",
+  "color": "Черный",
+  "price": 25900,
+  "url": "https://thepfm.ru/product/platie-maksi-s-volanom",
+  "sizes_in_stock": [
+   "XS-S",
+   "S-M"
+  ],
+  "files": [
+   "files/N12_1.jpg",
+   "files/N12_2.jpg",
+   "files/N12_3.jpg",
+   "files/N12_4.jpg",
+   "files/N12_5.jpg",
+   "files/N12_6.jpg",
+   "files/N12_7.jpg",
+   "files/N12_8.jpg",
+   "files/N12_9.jpg",
+   "files/N12_10.jpg",
+   "files/N12_11.jpg",
+   "files/N12_12.jpg",
+   "files/N12_13.jpg",
+   "files/N12_14.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "No image without a person on the page; packshot_file null. Page has 17 images; first 14 saved."
+ },
+ {
+  "code": "N13",
+  "shop": "limestore.com",
+  "title": "Кружевные босоножки на шпильке",
+  "color": "черный",
+  "price": 11999,
+  "url": "https://limestore.com/ru_ru/product/36068-1958_920_001_cernyi",
+  "sizes_in_stock": [
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N13_1.jpg",
+   "files/N13_2.jpg",
+   "files/N13_3.jpg",
+   "files/N13_4.jpg",
+   "files/N13_5.jpg",
+   "files/N13_6.jpg",
+   "files/N13_7.jpg"
+  ],
+  "packshot_file": "files/N13_3.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N14",
+  "shop": "HISS",
+  "title": "Жакет из твида Александр Маккуин кремовый/красный",
+  "color": "Кремовый/красный",
+  "price": 37900,
+  "url": "https://www.hiss.store/product/zhaket-iz-tvida-shanel-kremovyykrasnyy",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "files/N14_1.jpg",
+   "files/N14_2.jpg",
+   "files/N14_3.jpg",
+   "files/N14_4.jpg",
+   "files/N14_5.jpg",
+   "files/N14_6.jpg",
+   "files/N14_7.jpg",
+   "files/N14_8.jpg",
+   "files/N14_9.jpg",
+   "files/N14_10.jpg"
+  ],
+  "packshot_file": "files/N14_2.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N15",
+  "shop": "limestore.com",
+  "title": "Миди-юбка с баской",
+  "color": "красный",
+  "price": 6999,
+  "url": "https://limestore.com/ru_ru/product/39376-5354_228_610_krasnyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/N15_1.jpg",
+   "files/N15_2.jpg",
+   "files/N15_3.jpg",
+   "files/N15_4.jpg",
+   "files/N15_5.jpg",
+   "files/N15_6.jpg"
+  ],
+  "packshot_file": "files/N15_4.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N16",
+  "shop": "limestore.com",
+  "title": "Кожаные босоножки на прозрачной танкетке",
+  "color": "красный",
+  "price": 13999,
+  "url": "https://limestore.com/ru_ru/product/39286-4940_595_610_krasnyi",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N16_1.jpg",
+   "files/N16_2.jpg",
+   "files/N16_3.jpg",
+   "files/N16_4.jpg",
+   "files/N16_5.jpg",
+   "files/N16_6.jpg",
+   "files/N16_7.jpg",
+   "files/N16_8.jpg"
+  ],
+  "packshot_file": "files/N16_4.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "note": ""
+ },
+ {
+  "code": "N17",
+  "shop": "SELA",
+  "title": "Атласная сумка-клатч",
+  "color": "красный",
+  "price": 3999,
+  "url": "https://www.sela.ru/eshop/women/aksessuary/sumki/SL6812163206_70/",
+  "sizes_in_stock": [],
+  "files": [
+   "files/N17_1.jpg",
+   "files/N17_2.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "one size; stock not shown on page No image without a person on the page; packshot_file null."
+ },
+ {
+  "code": "N18",
+  "shop": "HISS",
+  "title": "Жакет с формообразующими бедрами из шерсти Александр Маккуин молочный",
+  "color": "Молочный",
+  "price": 32900,
+  "url": "https://www.hiss.store/product/zhaket-s-formoobrazuyuschimi-bedrami-iz-shersti-aleksandr-makkuin-molochnyy",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/N18_1.jpg",
+   "files/N18_2.jpg",
+   "files/N18_3.jpg",
+   "files/N18_4.jpg",
+   "files/N18_5.jpg",
+   "files/N18_6.jpg",
+   "files/N18_7.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "No image without a person on the page; packshot_file null."
+ },
+ {
+  "code": "N19",
+  "shop": "HISS",
+  "title": "Брюки из шерсти Александр Маккуин молочный",
+  "color": "Молочный",
+  "price": 19900,
+  "url": "https://www.hiss.store/product/bryuki-iz-shersti-aleksandr-makkuin-molochnyy",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/N19_1.jpg",
+   "files/N19_2.jpg",
+   "files/N19_3.jpg",
+   "files/N19_4.jpg",
+   "files/N19_5.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-04 HTTP 200",
+  "note": "No image without a person on the page; packshot_file null."
+ },
+ {
+  "code": "N20",
+  "shop": "Lamoda",
+  "title": "",
+  "color": "",
+  "price": null,
+  "url": "https://www.lamoda.ru/p/MP002XW1O2WX/",
+  "sizes_in_stock": [],
+  "files": [],
+  "packshot_file": null,
+  "checked": "2026-12-04 FAILED",
+  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+ },
+ {
+  "code": "S07C",
+  "shop": "THE PUH",
+  "title": "Черная короткая шуба из эко-меха",
+  "color": "черный",
+  "price": 10500,
+  "old_price": 17500,
+  "url": "https://thepuh.ru/woman/product/54906/",
+  "sizes_in_stock": [
+   "XS 40",
+   "S 42"
+  ],
+  "files": [
+   "files/S07C_1.jpg",
+   "files/S07C_2.jpg"
+  ],
+  "packshot_file": "files/S07C_1.jpg",
+  "checked": "2026-12-04 HTTP 200",
+  "generated": true,
+  "noperson": true,
+  "source_file": "shop gallery image 5 (front view), cropped to the jacket: edits/n/cut/ref/s07_crop.jpg",
+  "note": "Item-only cut-out generated from the shop's own photo: _1 ghost mannequin on white, _2 flat-lay warm off-white; 1200x1600."
+ }
+]
