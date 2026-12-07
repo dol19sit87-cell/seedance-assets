@@ -568,6 +568,27 @@
   "note": "Read 2026-12-07 via InSales .json: variants oversize small qty 1, medium qty 3, large qty 3, all available. Oversize cut. Runner-ups: (1) MISS CHIC «Шуба леопардовая из искусственного меха» серо-голубая, 115 см, 28 800 ₽, only oversize medium in stock (1) https://misschic.ru/product/shuba-leopardovaya ; (2) Фабрика АЛЕФ 7032/115/183 серо-синий леопард, 115 см, 10 900 ₽, size 42 shown, stock not verified https://fabrikaalef.ru/product/104491/ . Checked and SOLD OUT: Love Republic 6450531131-65 (XS–L qty 0) https://loverepublic.ru/catalog/odezhda/verhnyaya-odezhda/337051/ ; NINEL LAWINTER 53576 (all sizes disabled) https://ninel.ru/catalog/zhenskaja_odezhda/verkhnyaya_odezhda/shuby_zhenskie_eko/1127396/ . LIME has no leopard coat. All 14 images show a person; packshot_file null — item-only cut-out N22C (Codex, from N22_12 crop) added separately."
  },
  {
+  "code": "N22C",
+  "shop": "MISS CHIC",
+  "title": "Шуба леопардовая — предметный снимок без модели (сгенерирован по фото магазина)",
+  "color": "коричневый леопард",
+  "price": 28800,
+  "url": "https://misschic.ru/product/shuba-miss-chic-leopard",
+  "sizes_in_stock": [
+   "oversize small 42-46 (1 шт.)",
+   "oversize medium 42-50 (3 шт.)"
+  ],
+  "files": [
+   "files/N22C_1.jpg",
+   "files/N22C_2.jpg"
+  ],
+  "packshot_file": "files/N22C_1.jpg",
+  "checked": "2026-12-07 generated",
+  "generated": true,
+  "noperson": true,
+  "note": "Item-only cut-out made with Codex (gen_frame.sh, free) from a crop of files/N22_12.jpg (shop photo, misschic.ru). _1 ghost mannequin on white, _2 flat-lay warm off-white; 3:4, 1200x1600. Recipe edits/n/cut22/."
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
