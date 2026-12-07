@@ -516,6 +516,58 @@
   "old_price": 6990
  },
  {
+  "code": "N21",
+  "shop": "Love Republic",
+  "title": "Сумка-клатч с бантом (плотный текстиль, съёмная металлическая цепочка, магнитная застёжка; арт. 644220083-99)",
+  "color": "мультиколор",
+  "price": 6599,
+  "url": "https://loverepublic.ru/catalog/sumki/338237/",
+  "sizes_in_stock": [
+   "25*5*11 см (31 шт.)"
+  ],
+  "files": [
+   "files/N21_1.jpg",
+   "files/N21_2.jpg",
+   "files/N21_3.jpg",
+   "files/N21_4.jpg",
+   "files/N21_5.jpg"
+  ],
+  "packshot_file": "files/N21_4.jpg",
+  "checked": "2026-12-07 HTTP 200",
+  "note": "Read 2026-12-07 via curl (__NUXT_DATA__): isAvailable true, sku quantity 31. Collection «ВЕЧЕРНЯЯ КОЛЛЕКЦИЯ». Packshots: _1, _2, _4 (bag on white); _3 model; _5 detail."
+ },
+ {
+  "code": "N22",
+  "shop": "MISS CHIC",
+  "title": "Шуба леопардовая (искусственный мех, длина 120 см, золотые потайные клёпки, до −25°)",
+  "color": "коричневый леопард",
+  "price": 28800,
+  "url": "https://misschic.ru/product/shuba-miss-chic-leopard",
+  "sizes_in_stock": [
+   "oversize small 42-46 (1 шт.)",
+   "oversize medium 42-50 (3 шт.)"
+  ],
+  "files": [
+   "files/N22_1.jpg",
+   "files/N22_2.jpg",
+   "files/N22_3.jpg",
+   "files/N22_4.jpg",
+   "files/N22_5.jpg",
+   "files/N22_6.jpg",
+   "files/N22_7.jpg",
+   "files/N22_8.jpg",
+   "files/N22_9.jpg",
+   "files/N22_10.jpg",
+   "files/N22_11.jpg",
+   "files/N22_12.jpg",
+   "files/N22_13.jpg",
+   "files/N22_14.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-07 HTTP 200",
+  "note": "Read 2026-12-07 via InSales .json: variants oversize small qty 1, medium qty 3, large qty 3, all available. Oversize cut. Runner-ups: (1) MISS CHIC «Шуба леопардовая из искусственного меха» серо-голубая, 115 см, 28 800 ₽, only oversize medium in stock (1) https://misschic.ru/product/shuba-leopardovaya ; (2) Фабрика АЛЕФ 7032/115/183 серо-синий леопард, 115 см, 10 900 ₽, size 42 shown, stock not verified https://fabrikaalef.ru/product/104491/ . Checked and SOLD OUT: Love Republic 6450531131-65 (XS–L qty 0) https://loverepublic.ru/catalog/odezhda/verhnyaya-odezhda/337051/ ; NINEL LAWINTER 53576 (all sizes disabled) https://ninel.ru/catalog/zhenskaja_odezhda/verkhnyaya_odezhda/shuby_zhenskie_eko/1127396/ . LIME has no leopard coat. All 14 images show a person; packshot_file null — item-only cut-out N22C (Codex, from N22_12 crop) added separately."
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
