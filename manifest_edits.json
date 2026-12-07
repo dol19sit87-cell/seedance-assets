@@ -182,28 +182,56 @@
  {
   "code": "N08",
   "shop": "Lamoda",
-  "title": "",
-  "color": "",
-  "price": null,
-  "url": "https://www.lamoda.ru/p/MP002XW1OHSQ/",
-  "sizes_in_stock": [],
-  "files": [],
-  "packshot_file": null,
-  "checked": "2026-12-04 FAILED",
-  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+  "title": "Туфли Wysh (лодочки, острый нос, шпилька 10,8 см, кожа, принт красные цветы)",
+  "color": "черный",
+  "price": 10990,
+  "url": "https://www.lamoda.ru/p/mp002xw1ohsq/shoes-wysh-tufli/",
+  "sizes_in_stock": [
+   "36",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N08_1.jpg",
+   "files/N08_2.jpg",
+   "files/N08_3.jpg",
+   "files/N08_4.jpg",
+   "files/N08_5.jpg",
+   "files/N08_6.jpg",
+   "files/N08_7.jpg"
+  ],
+  "packshot_file": "files/N08_1.jpg",
+  "checked": "2026-12-07 HTTP 200 (read in Chrome 2026-12-07)",
+  "note": "Read 2026-12-07 in Rodion's Chrome (Lamoda blocks curl/built-in browser). Stock per size: 36:1, 37:0, 38:1, 39:2, 40:3, 41:2. Irina 37-39: 37=NO, 38=yes, 39=yes Packshots (shoe on white, no leg): _1–_4 (N09 _1–_5); the rest are model shots.",
+  "old_price": 11990
  },
  {
   "code": "N09",
   "shop": "Lamoda",
-  "title": "",
-  "color": "",
-  "price": null,
-  "url": "https://www.lamoda.ru/p/MP002XW1QVGO/",
-  "sizes_in_stock": [],
-  "files": [],
-  "packshot_file": null,
-  "checked": "2026-12-04 FAILED",
-  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+  "title": "Туфли Londri (верх текстиль)",
+  "color": "белый (принт зебра, черно-белый)",
+  "price": 7900,
+  "url": "https://www.lamoda.ru/p/mp002xw1qvgo/shoes-londri-tufli/",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "files": [
+   "files/N09_1.jpg",
+   "files/N09_2.jpg",
+   "files/N09_3.jpg",
+   "files/N09_4.jpg",
+   "files/N09_5.jpg",
+   "files/N09_6.jpg"
+  ],
+  "packshot_file": "files/N09_1.jpg",
+  "checked": "2026-12-07 HTTP 200 (read in Chrome 2026-12-07)",
+  "note": "Read 2026-12-07 in Rodion's Chrome (Lamoda blocks curl/built-in browser). Stock per size: 36:2, 37:7, 38:3, 39:9, 40:4. Irina 37-39: 37=yes, 38=yes, 39=yes Packshots (shoe on white, no leg): _1–_4 (N09 _1–_5); the rest are model shots."
  },
  {
   "code": "N10",
@@ -462,15 +490,30 @@
  {
   "code": "N20",
   "shop": "Lamoda",
-  "title": "",
-  "color": "",
-  "price": null,
-  "url": "https://www.lamoda.ru/p/MP002XW1O2WX/",
-  "sizes_in_stock": [],
-  "files": [],
-  "packshot_file": null,
-  "checked": "2026-12-04 FAILED",
-  "note": "Lamoda bot protection: curl gets a JS challenge page, built-in browser pane gets HTTP 403 'Запрос отклонен'. Not fetched."
+  "title": "Туфли Wysh (слингбэки на шпильке, экокожа под бежевого питона, вставка бирюзовый камень)",
+  "color": "бежевый",
+  "price": 4990,
+  "url": "https://www.lamoda.ru/p/mp002xw1o2wx/shoes-wysh-tufli/",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "41"
+  ],
+  "files": [
+   "files/N20_1.jpg",
+   "files/N20_2.jpg",
+   "files/N20_3.jpg",
+   "files/N20_4.jpg",
+   "files/N20_5.jpg",
+   "files/N20_6.jpg",
+   "files/N20_7.jpg"
+  ],
+  "packshot_file": "files/N20_1.jpg",
+  "checked": "2026-12-07 HTTP 200 (read in Chrome 2026-12-07)",
+  "note": "Read 2026-12-07 in Rodion's Chrome (Lamoda blocks curl/built-in browser). Stock per size: 36:1, 37:1, 38:5, 39:5, 40:0, 41:1. Irina 37-39: 37=yes, 38=yes, 39=yes Packshots (shoe on white, no leg): _1–_4 (N09 _1–_5); the rest are model shots.",
+  "old_price": 6990
  },
  {
   "code": "S07C",
