@@ -68,8 +68,8 @@
    "files/N03_8.jpg"
   ],
   "packshot_file": "files/N03_4.jpg",
-  "checked": "2026-12-04 HTTP 200",
-  "note": ""
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Stock re-checked 2026-12-08: online stock {'36': 14, '37': 17, '38': 18, '39': 13, '40': 10, '41': 9}."
  },
  {
   "code": "N04",
@@ -79,10 +79,11 @@
   "price": 8999,
   "url": "https://loverepublic.ru/catalog/odezhda/topy/338221/",
   "sizes_in_stock": [
-   "46",
-   "44",
-   "42",
-   "40"
+   "48 (1 шт.)",
+   "46 (10 шт.)",
+   "44 (12 шт.)",
+   "42 (11 шт.)",
+   "40 (17 шт.)"
   ],
   "files": [
    "files/N04_1.jpg",
@@ -93,8 +94,8 @@
    "files/N04_6.jpg"
   ],
   "packshot_file": "files/N04_5.jpg",
-  "checked": "2026-12-04 HTTP 200",
-  "note": ""
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Stock re-checked 2026-12-08 via curl: 48: 1, 46: 10, 44: 12, 42: 11, 40: 17."
  },
  {
   "code": "N05",
@@ -587,6 +588,292 @@
   "generated": true,
   "noperson": true,
   "note": "Item-only cut-out made with Codex (gen_frame.sh, free) from a crop of files/N22_12.jpg (shop photo, misschic.ru). _1 ghost mannequin on white, _2 flat-lay warm off-white; 3:4, 1200x1600. Recipe edits/n/cut22/."
+ },
+ {
+  "code": "N23",
+  "shop": "IDOL",
+  "title": "Брюки из фактурной шерсти (арт. ID6391961445-50)",
+  "color": "черный",
+  "price": 16990,
+  "url": "https://idol.ru/product/bryuki-iz-fakturnoj-shersti-id6391961445-50/",
+  "sizes_in_stock": [
+   "XS (последний)",
+   "S",
+   "M (последний)",
+   "L"
+  ],
+  "files": [
+   "files/N23_1.jpg",
+   "files/N23_2.jpg",
+   "files/N23_3.jpg",
+   "files/N23_4.jpg",
+   "files/N23_5.jpg",
+   "files/N23_6.jpg",
+   "files/N23_7.jpg",
+   "files/N23_8.jpg",
+   "files/N23_9.jpg",
+   "files/N23_10.jpg"
+  ],
+  "packshot_file": "files/N23_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/...externalId=44756 redirects to this idol.ru page. Wide trousers; M is the last one."
+ },
+ {
+  "code": "N24",
+  "shop": "Eclata",
+  "title": "Пояс-камербанд в черном цвете",
+  "color": "черный",
+  "price": 5900,
+  "url": "https://eclata.ru/novogodnyaya-kollekciya/poyas-kamerband-v-chernom-cvete",
+  "sizes_in_stock": [],
+  "files": [
+   "files/N24_1.jpg",
+   "files/N24_2.jpg",
+   "files/N24_3.jpg",
+   "files/N24_4.jpg",
+   "files/N24_5.jpg",
+   "files/N24_6.jpg",
+   "files/N24_7.jpg"
+  ],
+  "packshot_file": "files/N24_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: OUT OF STOCK — both sizes (XS-S, M-L) data-quantity 0, page shows «Нет в наличии»."
+ },
+ {
+  "code": "N25",
+  "shop": "WYSH",
+  "title": "Черные туфли (острый мыс, шпилька)",
+  "color": "черный",
+  "price": 15990,
+  "url": "https://wysh-brand.com/product/chernye-tufli",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N25_1.jpg",
+   "files/N25_2.jpg",
+   "files/N25_3.jpg",
+   "files/N25_4.jpg",
+   "files/N25_5.jpg",
+   "files/N25_6.jpg",
+   "files/N25_7.jpg"
+  ],
+  "packshot_file": "files/N25_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08. Pick for «black pointed stiletto pumps, YSL Opyum/Cassandra mood»: plain matte pointed pumps on a thin stiletto. Runner-up: WYSH «Черные лаковые туфли» patent, clear stiletto, 6990 ₽, sizes 36,37,38,39,40,41 — https://wysh-brand.com/product/lodochki . Also: WYSH «Черные лодочки с острым мысом» with ankle strap, 12990 ₽ (was 14 990), sizes 37,38,39,40,41 — https://wysh-brand.com/product/lodochki-21-045-05"
+ },
+ {
+  "code": "N26",
+  "shop": "KIMONOVA",
+  "title": "Пальто-кимоно из бархата и жаккарда",
+  "color": "черный бархат + серебристо-черный жаккард (леопард)",
+  "price": 39900,
+  "url": "https://kimonova.ru/outerwear/tproduct/669857711-261840483642-palto-kimono-iz-barhata-i-zhakkarda",
+  "sizes_in_stock": [
+   "OS (42–48), stock not tracked (Tilda, quantity empty)"
+  ],
+  "files": [
+   "files/N26_1.jpg",
+   "files/N26_2.jpg",
+   "files/N26_3.jpg",
+   "files/N26_4.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via Tilda store API. NO gold-black floor-length brocade kimono found in stock in her shops, LIME, Love Republic, 2MOOD, HISS or via web search; this is the CLOSEST: long kimono coat, velvet + jacquard with brocade elements, wide sleeves, belt — but silver/black, not gold, ankle-length. Also made to measure. Runner-ups (same brand, stock not tracked): «Пальто из бархата и жаккарда» black velvet + fuchsia/black brocade, 45 500 ₽ — https://kimonova.ru/outerwear/tproduct/669857711-561948768702-palto-iz-barhata-i-zhakkarda ; «Пальто из жаккарда «Шелковый Путь»» textured black jacquard kimono coat, 34 000 ₽, sizes 42-44/46-48 — https://kimonova.ru/new/tproduct/437184344-880799182152-palto-iz-zhakkarda-shelkovii-put . All photos show a model; cut-out in N26C."
+ },
+ {
+  "code": "N27",
+  "shop": "PFM",
+  "title": "Тюрбан",
+  "color": "черный",
+  "price": 3900,
+  "url": "https://thepfm.ru/product/tyurban-2",
+  "sizes_in_stock": [
+   "OS (6 шт.)"
+  ],
+  "files": [
+   "files/N27_1.jpg",
+   "files/N27_2.jpg",
+   "files/N27_3.jpg",
+   "files/N27_4.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via InSales .json: OS black qty 6. All photos show a model; item-only cut-out in N27C. Runner-up: PFM «Повязка трикотажная» black wide headband (not knotted), 990 ₽, qty 54 — https://thepfm.ru/product/povyazka-trikotazhnaya-pfm-3 . Same turban in beige, 3 900 ₽, qty 2 — https://thepfm.ru/product/tyurban"
+ },
+ {
+  "code": "N28",
+  "shop": "WYSH",
+  "title": "Бархатные красные туфли",
+  "color": "красный",
+  "price": 7990,
+  "url": "https://wysh-brand.com/product/barhatnye-krasnye-tufli",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38"
+  ],
+  "files": [
+   "files/N28_1.jpg",
+   "files/N28_2.jpg",
+   "files/N28_3.jpg",
+   "files/N28_4.jpg",
+   "files/N28_5.jpg",
+   "files/N28_6.jpg",
+   "files/N28_7.jpg",
+   "files/N28_8.jpg"
+  ],
+  "packshot_file": "files/N28_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via wysh API: 36/37/38 available, 39–41 sold out (size labels as on site). PARTY COLLECTION, textile velvet upper."
+ },
+ {
+  "code": "N29",
+  "shop": "LOVE REPUBLIC",
+  "title": "Юбка А-силуэта с кокеткой (арт. 6452217203-70)",
+  "color": "красный",
+  "price": 10999,
+  "url": "https://loverepublic.ru/catalog/odezhda/yubki/335686/",
+  "sizes_in_stock": [
+   "44 (6 шт.)",
+   "42 (9 шт.)",
+   "40 (6 шт.)"
+  ],
+  "files": [
+   "files/N29_1.jpg",
+   "files/N29_2.jpg",
+   "files/N29_3.jpg",
+   "files/N29_4.jpg",
+   "files/N29_5.jpg",
+   "files/N29_6.jpg"
+  ],
+  "packshot_file": "files/N29_2.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via curl (__NUXT_DATA__): 46 and 48 sold out; 44: 6, 42: 9, 40: 6. Long A-line cotton skirt, pleats, wide waistband. ВЕЧЕРНЯЯ КОЛЛЕКЦИЯ."
+ },
+ {
+  "code": "N30",
+  "shop": "LOVE REPUBLIC",
+  "title": "Сумка-клатч из экокожи с цепочкой (арт. 644820044-50)",
+  "color": "черный",
+  "price": 3999,
+  "url": "https://loverepublic.ru/catalog/sumki/324332/",
+  "sizes_in_stock": [],
+  "files": [
+   "files/N30_1.jpg",
+   "files/N30_2.jpg",
+   "files/N30_3.jpg",
+   "files/N30_4.jpg"
+  ],
+  "packshot_file": "files/N30_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: OUT OF STOCK online (isAvailable false, NO SIZE qty 0). Sale price 3 999 (was 5 999).",
+  "old_price": 5999
+ },
+ {
+  "code": "N31",
+  "shop": "limestore.com",
+  "title": "Приталенный топ-жилет архитектурного кроя",
+  "color": "темно-красный",
+  "price": 6999,
+  "url": "https://limestore.com/ru_ru/product/35671-1084_325_601_temno_krasnyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/N31_1.jpg",
+   "files/N31_2.jpg",
+   "files/N31_3.jpg",
+   "files/N31_4.jpg",
+   "files/N31_5.jpg",
+   "files/N31_6.jpg"
+  ],
+  "packshot_file": "files/N31_4.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: online stock {'XS': 25, 'S': 32, 'M': 29, 'L': 21, 'XL': 10}. Pick for «short red festive top»: fitted red halter top-vest with buttons and peplum — closest in stock; NOT cropped (no in-stock red cropped satin/velvet top found in LIME, Love Republic, 2MOOD, PFM). Runner-up: LOVE REPUBLIC «Топ с контрастной отделкой», red cami with cream piping, 2 599 ₽, 40: 167, 42: 98, 44: 86, 46: 73, 48: 17 — https://loverepublic.ru/catalog/odezhda/topy/340260/ . Sold out: LR «Топ из бархата» burgundy velvet 7 999 — https://loverepublic.ru/catalog/odezhda/topy/338123/"
+ },
+ {
+  "code": "N32",
+  "shop": "limestore.com",
+  "title": "Брюки с карманами с клапанами",
+  "color": "темно-коричневый",
+  "price": 7999,
+  "url": "https://limestore.com/ru_ru/product/39176-5445_828_201_temno_koricnevyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/N32_1.jpg",
+   "files/N32_2.jpg",
+   "files/N32_3.jpg",
+   "files/N32_4.jpg",
+   "files/N32_5.jpg",
+   "files/N32_6.jpg",
+   "files/N32_7.jpg"
+  ],
+  "packshot_file": "files/N32_5.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: online stock {'XS': 19, 'S': 33, 'M': 19, 'L': 25, 'XL': 12}."
+ },
+ {
+  "code": "N33",
+  "shop": "limestore.com",
+  "title": "Укороченная шуба из объемного меха",
+  "color": "коричневый",
+  "price": 15999,
+  "url": "https://limestore.com/ru_ru/product/36312-8252_024_210_koricnevyi",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "files": [
+   "files/N33_1.jpg",
+   "files/N33_2.jpg",
+   "files/N33_3.jpg",
+   "files/N33_4.jpg",
+   "files/N33_5.jpg"
+  ],
+  "packshot_file": "files/N33_3.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: online stock {'XS': 14, 'S': 34, 'M': 33, 'L': 0}. L sold out."
+ },
+ {
+  "code": "N34",
+  "shop": "limestore.com",
+  "title": "Металлическая сумка",
+  "color": "золотой",
+  "price": 7999,
+  "url": "https://limestore.com/ru_ru/product/39534-5159_992_710_zolotoi",
+  "sizes_in_stock": [
+   "ЕДИНЫЙ РАЗМЕР"
+  ],
+  "files": [
+   "files/N34_1.jpg",
+   "files/N34_2.jpg",
+   "files/N34_3.jpg",
+   "files/N34_4.jpg",
+   "files/N34_5.jpg",
+   "files/N34_6.jpg",
+   "files/N34_7.jpg"
+  ],
+  "packshot_file": "files/N34_4.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08: online stock {'ЕДИНЫЙ РАЗМЕР': 38}."
  },
  {
   "code": "S07C",
