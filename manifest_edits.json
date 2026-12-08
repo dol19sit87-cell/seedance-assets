@@ -688,6 +688,27 @@
   "note": "Read 2026-12-08 via Tilda store API. NO gold-black floor-length brocade kimono found in stock in her shops, LIME, Love Republic, 2MOOD, HISS or via web search; this is the CLOSEST: long kimono coat, velvet + jacquard with brocade elements, wide sleeves, belt — but silver/black, not gold, ankle-length. Also made to measure. Runner-ups (same brand, stock not tracked): «Пальто из бархата и жаккарда» black velvet + fuchsia/black brocade, 45 500 ₽ — https://kimonova.ru/outerwear/tproduct/669857711-561948768702-palto-iz-barhata-i-zhakkarda ; «Пальто из жаккарда «Шелковый Путь»» textured black jacquard kimono coat, 34 000 ₽, sizes 42-44/46-48 — https://kimonova.ru/new/tproduct/437184344-880799182152-palto-iz-zhakkarda-shelkovii-put . All photos show a model; cut-out in N26C."
  },
  {
+  "code": "N26C",
+  "shop": "KIMONOVA",
+  "title": "Пальто-кимоно из бархата и жаккарда",
+  "color": "черный бархат + серебристо-черный жаккард (леопард)",
+  "price": 39900,
+  "url": "https://kimonova.ru/outerwear/tproduct/669857711-261840483642-palto-kimono-iz-barhata-i-zhakkarda",
+  "sizes_in_stock": [
+   "OS (42–48), stock not tracked (Tilda, quantity empty)"
+  ],
+  "files": [
+   "files/N26C_1.jpg",
+   "files/N26C_2.jpg"
+  ],
+  "packshot_file": "files/N26C_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "generated": true,
+  "noperson": true,
+  "source_file": "shop gallery image 1 (full-length front), cropped below the chin: edits/n2x/cut/ref/n26_crop.jpg",
+  "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). _1 ghost mannequin on white, _2 flat-lay warm off-white; 1200x1600."
+ },
+ {
   "code": "N27",
   "shop": "PFM",
   "title": "Тюрбан",
@@ -706,6 +727,26 @@
   "packshot_file": null,
   "checked": "2026-12-08 HTTP 200",
   "note": "Read 2026-12-08 via InSales .json: OS black qty 6. All photos show a model; item-only cut-out in N27C. Runner-up: PFM «Повязка трикотажная» black wide headband (not knotted), 990 ₽, qty 54 — https://thepfm.ru/product/povyazka-trikotazhnaya-pfm-3 . Same turban in beige, 3 900 ₽, qty 2 — https://thepfm.ru/product/tyurban"
+ },
+ {
+  "code": "N27C",
+  "shop": "PFM",
+  "title": "Тюрбан",
+  "color": "черный",
+  "price": 3900,
+  "url": "https://thepfm.ru/product/tyurban-2",
+  "sizes_in_stock": [
+   "OS (6 шт.)"
+  ],
+  "files": [
+   "files/N27C_1.jpg"
+  ],
+  "packshot_file": "files/N27C_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "generated": true,
+  "noperson": true,
+  "source_file": "shop gallery image 3 (front), cropped above the eyes: edits/n2x/cut/ref/n27_crop.jpg",
+  "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). Invisible-head ghost mannequin on white; 1200x1600."
  },
  {
   "code": "N28",
