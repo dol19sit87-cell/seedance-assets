@@ -917,6 +917,124 @@
   "note": "Read 2026-12-08: online stock {'ЕДИНЫЙ РАЗМЕР': 38}."
  },
  {
+  "code": "N35",
+  "shop": "WYSH",
+  "title": "Изумрудные туфли",
+  "color": "изумрудный",
+  "price": 15990,
+  "url": "https://wysh-brand.com/product/izumrudnye-tufli",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N35_1.jpg",
+   "files/N35_2.jpg",
+   "files/N35_3.jpg",
+   "files/N35_4.jpg",
+   "files/N35_5.jpg",
+   "files/N35_6.jpg",
+   "files/N35_7.jpg"
+  ],
+  "packshot_file": "files/N35_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via wysh API: sizes 36–41 all available (37–39 in stock). Natural leather, heel height 16 cm (item height).",
+  "group": "NY"
+ },
+ {
+  "code": "N36",
+  "shop": "Love Republic",
+  "title": "Сумка с бисером",
+  "color": "молочный",
+  "price": 5999,
+  "url": "https://loverepublic.ru/catalog/sumki/338810/",
+  "sizes_in_stock": [
+   "15*4*18 см"
+  ],
+  "files": [
+   "files/N36_1.jpg",
+   "files/N36_2.jpg",
+   "files/N36_3.jpg",
+   "files/N36_4.jpg",
+   "files/N36_5.jpg"
+  ],
+  "packshot_file": "files/N36_2.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via curl (__NUXT_DATA__): in stock, quantity 7. Beaded bag, milky.",
+  "group": "NY"
+ },
+ {
+  "code": "N37",
+  "shop": "KIMONOVA",
+  "title": "Кимоно Diva gold",
+  "color": "золотой",
+  "price": 49900,
+  "url": "https://kimonova.ru/kimono/tproduct/437230032-277045059971-kimono-diva-gold",
+  "sizes_in_stock": [
+   "ONE SIZE (42–48)"
+  ],
+  "files": [
+   "files/N37_1.jpg",
+   "files/N37_2.jpg",
+   "files/N37_3.jpg",
+   "files/N37_4.jpg",
+   "files/N37_5.jpg",
+   "files/N37_6.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via Tilda store API (kimonova.ru/kimono part 657702541961): stock not tracked (quantity empty), one size, made-to-measure possible. Long flowing robe, gold sequin fabric, viscose-satin lining, ostrich-feather trim, wide sleeves; gold only (no black). No gold-black brocade kimono found in KIMONOVA, LIME, Love Republic, Befree. Runner-ups: (1) KIMONOVA «Роскошное кимоно из бархата и жаккарда Black Diamond» 32 000, black velvet + black jacquard, fringe hem, belt, stock not tracked — https://kimonova.ru/kimono/tproduct/437230032-961790982731-roskoshnoe-kimono-iz-barhata-i-zhakkarda ; (2) ROKOVÁYA «Кимоно \"Жаккард\"» ecru relief jacquard, 6 500 (was 11 500), XS/S qty 2, M/L sold out — https://rokovaya.ru/product/kimono",
+  "group": "NY"
+ },
+ {
+  "code": "N38",
+  "shop": "INCANTO",
+  "title": "Боди INCANTO CD1423",
+  "color": "черный",
+  "price": 8999,
+  "url": "https://incanto.eu/products/bodi_incanto_cd1423/",
+  "sizes_in_stock": [
+   "70B",
+   "75B",
+   "80B"
+  ],
+  "files": [
+   "files/N38_1.jpg",
+   "files/N38_2.jpg",
+   "files/N38_3.jpg",
+   "files/N38_4.jpg",
+   "files/N38_5.jpg",
+   "files/N38_6.jpg"
+  ],
+  "packshot_file": "files/N38_4.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via curl (incanto.eu ld+json offers): 70B/75B/80B InStock, 75C/80C OutOfStock. Black lace + mesh, thin straps (lace 100% nylon; mesh 89% nylon 11% elastane). Runner-up: INCANTO «Боди CD1047» black sheer mesh, thin straps, 3 999, sizes 70/75/80 InStock — https://incanto.eu/products/bodi_cd1047/",
+  "group": "NY"
+ },
+ {
+  "code": "N39",
+  "shop": "BOLSHE SENSE",
+  "title": "Топ Bolshe",
+  "color": "красный",
+  "price": 3900,
+  "url": "https://bolshesense.ru/catalog/tproduct/832426934-441364144173-top-bolshe",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "files/N39_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-08 HTTP 200",
+  "note": "Read 2026-12-08 via Tilda store list (bolshesense.ru/catalog): colour Красный, sizes XS-S/M-L listed; stock not tracked. Short cropped fitted red jersey T-shirt with a small black «BOLSHE» print (casual, not satin/velvet), shows the waist. The shop gallery's 2nd image (a black top) is another colour and is left out (file N39_2.jpg kept on disk only). Runner-up: none found that is red, cropped and festive (checked Befree crop/tops/corsets, Lichi 554 tops, Eclata NY, ROKOVÁYA, Love Republic all clothing, her shop dumps; 12 Storeez/Gloria Jeans/Ozon block bots). Near-miss: Lichi «Bandeau top with a peplum» maroon 8 499, XS 35/S 75/M 24 — https://lichi.com/ru/ru/product/53021",
+  "group": "NY"
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
