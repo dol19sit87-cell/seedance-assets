@@ -969,13 +969,13 @@
  },
  {
   "code": "N37",
-  "shop": "KIMONOVA",
-  "title": "Кимоно Diva gold",
+  "shop": "BANNI",
+  "title": "Кимоно «Сулейман»",
   "color": "золотой",
-  "price": 49900,
-  "url": "https://kimonova.ru/kimono/tproduct/437230032-277045059971-kimono-diva-gold",
+  "price": 16900,
+  "url": "https://www.banni-shop.ru/tproduct/725093997823-kimono-suleiman",
   "sizes_in_stock": [
-   "ONE SIZE (42–48)"
+   "One size"
   ],
   "files": [
    "files/N37_1.jpg",
@@ -983,11 +983,13 @@
    "files/N37_3.jpg",
    "files/N37_4.jpg",
    "files/N37_5.jpg",
-   "files/N37_6.jpg"
+   "files/N37_6.jpg",
+   "files/N37_7.jpg",
+   "files/N37_8.jpg"
   ],
   "packshot_file": null,
   "checked": "2026-12-08 HTTP 200",
-  "note": "Read 2026-12-08 via Tilda store API (kimonova.ru/kimono part 657702541961): stock not tracked (quantity empty), one size, made-to-measure possible. Long flowing robe, gold sequin fabric, viscose-satin lining, ostrich-feather trim, wide sleeves; gold only (no black). No gold-black brocade kimono found in KIMONOVA, LIME, Love Republic, Befree. Runner-ups: (1) KIMONOVA «Роскошное кимоно из бархата и жаккарда Black Diamond» 32 000, black velvet + black jacquard, fringe hem, belt, stock not tracked — https://kimonova.ru/kimono/tproduct/437230032-961790982731-roskoshnoe-kimono-iz-barhata-i-zhakkarda ; (2) ROKOVÁYA «Кимоно \"Жаккард\"» ecru relief jacquard, 6 500 (was 11 500), XS/S qty 2, M/L sold out — https://rokovaya.ru/product/kimono",
+  "note": "The exact kimono from Tanya Teyla's Marrakech photo (Rodion 08.12 17:26Z): found by Google Lens on the robe crop → @banni_official post Df-TdW-CMah (20.11.2026, «Новинка кимоно «Сулейман»», sold at banni-shop.ru). Gold crinkled jacquard, black satin facing and cuffs, long. Read 2026-12-08 via Tilda store list: One size listed, stock not tracked. Replaces KIMONOVA Diva gold (old files moved to НА УДАЛЕНИЕ — 2026-12-08/irshops-N37-diva-gold). Images are the brand's own mirror selfies, no packshot.",
   "group": "NY"
  },
  {
@@ -1035,6 +1037,27 @@
   "group": "NY"
  },
  {
+  "code": "N39C",
+  "shop": "BOLSHE SENSE",
+  "title": "Топ Bolshe",
+  "color": "красный",
+  "price": 3900,
+  "url": "https://bolshesense.ru/catalog/tproduct/832426934-441364144173-top-bolshe",
+  "sizes_in_stock": [
+   "XS-S",
+   "M-L"
+  ],
+  "files": [
+   "files/N39C_1.jpg"
+  ],
+  "packshot_file": "files/N39C_1.jpg",
+  "checked": "2026-12-08 HTTP 200",
+  "generated": true,
+  "noperson": true,
+  "source_file": "shop gallery image 1, torso crop without the face: edits/n3x/cut/ref/n39_crop.jpg",
+  "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). _1 ghost mannequin on white."
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
@@ -1056,47 +1079,5 @@
   "noperson": true,
   "source_file": "shop gallery image 5 (front view), cropped to the jacket: edits/n/cut/ref/s07_crop.jpg",
   "note": "Item-only cut-out generated from the shop's own photo: _1 ghost mannequin on white, _2 flat-lay warm off-white; 1200x1600."
- },
- {
-  "code": "N37C",
-  "shop": "KIMONOVA",
-  "title": "Кимоно Diva gold",
-  "color": "золотой",
-  "price": 49900,
-  "url": "https://kimonova.ru/kimono/tproduct/437230032-277045059971-kimono-diva-gold",
-  "sizes_in_stock": [
-   "ONE SIZE (42–48)"
-  ],
-  "files": [
-   "files/N37C_1.jpg",
-   "files/N37C_2.jpg"
-  ],
-  "packshot_file": "files/N37C_1.jpg",
-  "checked": "2026-12-08 HTTP 200",
-  "generated": true,
-  "noperson": true,
-  "source_file": "shop gallery image 1 (full-length front), cropped below the chin: edits/n3x/cut/ref/n37_crop.jpg",
-  "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). _1 ghost mannequin on white, _2 flat-lay warm off-white."
- },
- {
-  "code": "N39C",
-  "shop": "BOLSHE SENSE",
-  "title": "Топ Bolshe",
-  "color": "красный",
-  "price": 3900,
-  "url": "https://bolshesense.ru/catalog/tproduct/832426934-441364144173-top-bolshe",
-  "sizes_in_stock": [
-   "XS-S",
-   "M-L"
-  ],
-  "files": [
-   "files/N39C_1.jpg"
-  ],
-  "packshot_file": "files/N39C_1.jpg",
-  "checked": "2026-12-08 HTTP 200",
-  "generated": true,
-  "noperson": true,
-  "source_file": "shop gallery image 1, torso crop without the face: edits/n3x/cut/ref/n39_crop.jpg",
-  "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). _1 ghost mannequin on white."
  }
 ]
