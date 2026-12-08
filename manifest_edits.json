@@ -1058,6 +1058,243 @@
   "note": "Item-only cut-out generated from the shop's own photo (face cropped out of the reference). _1 ghost mannequin on white."
  },
  {
+  "code": "N41",
+  "shop": "IDOL",
+  "title": "Юбка Mirage с пайетками (арт. ID6421124351)",
+  "color": "черный",
+  "price": 16990,
+  "url": "https://idol.ru/product/yubka-mirage-s-payetkami-id6421124351-50/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/N41_1.jpg",
+   "files/N41_2.jpg",
+   "files/N41_3.jpg",
+   "files/N41_4.jpg",
+   "files/N41_5.jpg",
+   "files/N41_6.jpg"
+  ],
+  "packshot_file": "files/N41_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/catalog-tab/productScreen?externalId=46260 redirects here.",
+  "group": "new look A (Idol)"
+ },
+ {
+  "code": "N42",
+  "shop": "IDOL",
+  "title": "Туфли Grace с отделкой из перьев (арт. ID6421320802)",
+  "color": "черный",
+  "price": 19990,
+  "url": "https://idol.ru/product/tufli-grace-s-otdelkoy-iz-peryev-id6421320802-50/",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "files": [
+   "files/N42_1.jpg",
+   "files/N42_2.jpg",
+   "files/N42_3.jpg",
+   "files/N42_4.jpg",
+   "files/N42_5.jpg",
+   "files/N42_6.jpg",
+   "files/N42_7.jpg"
+  ],
+  "packshot_file": "files/N42_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/catalog-tab/productScreen?externalId=46862 redirects here.",
+  "group": "new look A (Idol)"
+ },
+ {
+  "code": "N43",
+  "shop": "IDOL",
+  "title": "Сумка onyx (арт. ID6421200043)",
+  "color": "черный",
+  "price": 9990,
+  "url": "https://idol.ru/product/sumka-onyx-id6421200043-50/",
+  "sizes_in_stock": [
+   "12*12,5*12,5 см"
+  ],
+  "files": [
+   "files/N43_1.jpg",
+   "files/N43_2.jpg",
+   "files/N43_3.jpg",
+   "files/N43_4.jpg",
+   "files/N43_5.jpg"
+  ],
+  "packshot_file": "files/N43_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/catalog-tab/productScreen?externalId=46549 redirects here.",
+  "group": "new look A (Idol)"
+ },
+ {
+  "code": "N44",
+  "shop": "IDOL",
+  "title": "Жакет из костюмной шерсти (арт. ID6411092911)",
+  "color": "черный",
+  "price": 39990,
+  "url": "https://idol.ru/product/zhaket-iz-kostyumnoy-shersti-id6411092911-50/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "files": [
+   "files/N44_1.jpg",
+   "files/N44_2.jpg",
+   "files/N44_3.jpg",
+   "files/N44_4.jpg",
+   "files/N44_5.jpg",
+   "files/N44_6.jpg",
+   "files/N44_7.jpg"
+  ],
+  "packshot_file": "files/N44_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/catalog-tab/productScreen?externalId=46332 redirects here.",
+  "group": "new look A (Idol)"
+ },
+ {
+  "code": "N45",
+  "shop": "LOVE REPUBLIC",
+  "title": "Мини-платье с пайетками (арт. 6452616516-429)",
+  "color": "перламутровый",
+  "price": 16999,
+  "url": "https://loverepublic.ru/catalog/odezhda/platya/339561/",
+  "sizes_in_stock": [],
+  "files": [
+   "files/N45_1.jpg",
+   "files/N45_2.jpg",
+   "files/N45_3.jpg",
+   "files/N45_4.jpg",
+   "files/N45_5.jpg",
+   "files/N45_6.jpg"
+  ],
+  "packshot_file": "files/N45_3.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (LR __NUXT_DATA__). OUT OF STOCK: sku quantity 0 for 40, 42, 44, 46, 48; page says «Нет в наличии». No other colour of this dress on the page.",
+  "group": "new look B"
+ },
+ {
+  "code": "N46",
+  "shop": "PFM",
+  "title": "Жакет объемный",
+  "color": "черный",
+  "price": 25900,
+  "url": "https://thepfm.ru/product/zhaket-over-new-22d02e",
+  "sizes_in_stock": [
+   "XS-S (14 шт.)",
+   "M-L (28 шт.)"
+  ],
+  "files": [
+   "files/N46_1.jpg",
+   "files/N46_2.jpg",
+   "files/N46_3.jpg",
+   "files/N46_4.jpg",
+   "files/N46_5.jpg",
+   "files/N46_6.jpg",
+   "files/N46_7.jpg",
+   "files/N46_8.jpg",
+   "files/N46_9.jpg",
+   "files/N46_10.jpg",
+   "files/N46_11.jpg",
+   "files/N46_12.jpg",
+   "files/N46_13.jpg",
+   "files/N46_14.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (InSales product .json). Sizes XS-S and M-L. No person-free photo on the site (N46_8 is a close-up on a model); cut-out N46C generated from N46_3.",
+  "group": "new look B"
+ },
+ {
+  "code": "N47",
+  "shop": "2MOOD",
+  "title": "Бархатный клатч с кисточкой",
+  "color": "черный",
+  "price": 6980,
+  "url": "https://www.2moodstore.com/collection/katalog/barkhatnyy_klatch_s_kistochkoy_chernogo_tsveta/",
+  "sizes_in_stock": [
+   "OS (13 шт.)"
+  ],
+  "files": [
+   "files/N47_1.jpg",
+   "files/N47_2.jpg",
+   "files/N47_3.jpg",
+   "files/N47_4.jpg",
+   "files/N47_5.jpg",
+   "files/N47_6.jpg",
+   "files/N47_7.jpg",
+   "files/N47_8.jpg",
+   "files/N47_9.jpg"
+  ],
+  "packshot_file": "files/N47_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (2MOOD __NEXT_DATA__ product-x).",
+  "group": "new look B"
+ },
+ {
+  "code": "N48",
+  "shop": "WYSH",
+  "title": "Черные босоножки с мехом",
+  "color": "черный",
+  "price": 8990,
+  "url": "https://wysh-brand.com/product/chernye-bosonozhki-s-mehom",
+  "sizes_in_stock": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "files": [
+   "files/N48_1.jpg",
+   "files/N48_2.jpg",
+   "files/N48_3.jpg",
+   "files/N48_4.jpg"
+  ],
+  "packshot_file": "files/N48_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via WYSH API /api/v1/products/<slug>. Natural fur + textile, stiletto 10.5 cm. Sizes 36–41 available (no quantities).",
+  "group": "new look B"
+ },
+ {
+  "code": "N49",
+  "shop": "IDOL",
+  "title": "Блуза flare с пайетками (арт. ID6421123651)",
+  "color": "темно-серый",
+  "price": 12990,
+  "url": "https://idol.ru/product/bluza-flare-s-payetkami-id6421123651-37/",
+  "sizes_in_stock": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "files": [
+   "files/N49_1.jpg",
+   "files/N49_2.jpg",
+   "files/N49_3.jpg",
+   "files/N49_4.jpg",
+   "files/N49_5.jpg",
+   "files/N49_6.jpg",
+   "files/N49_7.jpg"
+  ],
+  "packshot_file": "files/N49_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (idol.ru __NUXT_DATA__). Her link idol.fittin.ru/catalog-tab/productScreen?externalId=46176 redirects here.",
+  "group": "look 9: blouse replaces N39 tee"
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
