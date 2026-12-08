@@ -1215,6 +1215,28 @@
   "group": "new look B"
  },
  {
+  "code": "N46C",
+  "shop": "PFM",
+  "title": "Жакет объемный — cut-out (generated packshot)",
+  "color": "красный",
+  "price": 25900,
+  "url": "https://thepfm.ru/product/zhaket-over-new-22d02e",
+  "sizes_in_stock": [
+   "XS-S (14 шт.)",
+   "M-L (28 шт.)"
+  ],
+  "files": [
+   "files/N46C_1.jpg"
+  ],
+  "packshot_file": "files/N46C_1.jpg",
+  "checked": "2026-12-09",
+  "generated": true,
+  "noperson": true,
+  "source_file": "edits/n4x/cut/ref/n46_crop.jpg",
+  "note": "Generated ghost-mannequin packshot of N46 PFM jacket from N46_3 (face cropped out). Not a shop photo.",
+  "colour": "черный"
+ },
+ {
   "code": "N47",
   "shop": "2MOOD",
   "title": "Бархатный клатч с кисточкой",
