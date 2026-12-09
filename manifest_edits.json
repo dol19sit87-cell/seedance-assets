@@ -1427,5 +1427,27 @@
   "noperson": true,
   "source_file": "shop gallery image 5 (front view), cropped to the jacket: edits/n/cut/ref/s07_crop.jpg",
   "note": "Item-only cut-out generated from the shop's own photo: _1 ghost mannequin on white, _2 flat-lay warm off-white; 1200x1600."
+ },
+ {
+  "code": "N52C",
+  "shop": "ROKOVÁYA",
+  "title": "Платье мини из бахромы",
+  "color": "шампань",
+  "price": 9000,
+  "url": "https://rokovaya.ru/product/platie-mini-iz-bahromy-m",
+  "sizes_in_stock": [
+   "S (1 шт.)",
+   "L (1 шт.)"
+  ],
+  "files": [
+   "files/N52C_1.jpg",
+   "files/N52C_2.jpg"
+  ],
+  "packshot_file": "files/N52C_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "generated": true,
+  "noperson": true,
+  "source_file": "edits/n52/cut/ref/n52_crop.jpg (crop of N52_5, face removed)",
+  "note": "Item-only cut-out of N52 ROKOVÁYA champagne fringe mini (shop has no person-free photo): _1 ghost mannequin on white, _2 flat-lay. Generated 2026-12-09 from the shop photo crop."
  }
 ]
