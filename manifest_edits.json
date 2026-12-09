@@ -1,5 +1,22 @@
 [
  {
+  "code": "COVER",
+  "shop": null,
+  "title": "Главное фото гайда (новогодний вариант 3, золотые огни)",
+  "color": null,
+  "price": null,
+  "url": null,
+  "sizes_in_stock": [],
+  "files": [
+   "files/COVER_1.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-09",
+  "generated": true,
+  "source_file": "files/COVER_orig.png",
+  "note": "Rodion picked variant 3 (C) 09.12 08:04Z. Generated from IMG_6101.PNG with ref Tiffany & Co. Holiday 2026 (W Magazine best-holiday-2026-campaigns). 1086x1448, 3:4."
+ },
+ {
   "code": "N01",
   "shop": "PFM",
   "title": "Юбка из пушистого трикотажа",
@@ -1316,6 +1333,48 @@
   "group": "look 9: blouse replaces N39 tee"
  },
  {
+  "code": "N50",
+  "shop": "LOVE REPUBLIC",
+  "title": "Пояс-баска с перьями (арт. 644221043-50)",
+  "color": "черный",
+  "price": 5999,
+  "url": "https://loverepublic.ru/catalog/odezhda/trends/337113/",
+  "sizes_in_stock": [
+   "191 см, one size (8 шт.)"
+  ],
+  "files": [
+   "files/N50_1.jpg",
+   "files/N50_2.jpg",
+   "files/N50_3.jpg",
+   "files/N50_4.jpg"
+  ],
+  "packshot_file": "files/N50_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via curl (LR __NUXT_DATA__), isAvailable true, qty 8. Replaces N24 Eclata black cummerbund (sold out) in party look 12: wide black waist sash/corset belt with feather trim, ties at the front. Runner-ups: LR «Пояс-баска из экокожи» black 2 999 (was 4 999), 67 см qty 11, https://loverepublic.ru/catalog/acces_bijoux/belts/334595/ ; LR «Пояс-баска» black 2 999 (was 4 999), qty 7, https://loverepublic.ru/catalog/acces_bijoux/belts/334650/ . No black cummerbund/corset belt in stock at Eclata (other colours only), LIME (narrow belts only), 2MOOD/PFM/ASKENT/WYSH dumps.",
+  "group": "replaces N24 (look 12)"
+ },
+ {
+  "code": "N51",
+  "shop": "WYSH",
+  "title": "Черный клатч (арт. 99-037-BLK)",
+  "color": "черный",
+  "price": 5990,
+  "url": "https://wysh-brand.com/product/sumka-zhenskaya-99-037-blk",
+  "sizes_in_stock": [
+   "one size (в наличии)"
+  ],
+  "files": [
+   "files/N51_1.jpg",
+   "files/N51_2.jpg",
+   "files/N51_3.jpg",
+   "files/N51_4.jpg"
+  ],
+  "packshot_file": "files/N51_1.jpg",
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via WYSH API /api/v1/products, size available true. Replaces N30 LR black chain clutch (sold out) in corporate look 9: soft black leather-look pouch clutch. Runner-ups: WYSH «Черный клатч с бахромой» 5 990, available, https://wysh-brand.com/product/chernyy-klatch-s-bahromoy (envelope clutch with tassel); LIME «Сумка-бокс со змеиным тиснением» black 6 599, in stock online, https://limestore.com/ru_ru/product/38964-4367_093_001_cernyi . Eclata «Клатч-конверт» and LR black clutches sold out.",
+  "group": "replaces N30 (look 9)"
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
@@ -1337,22 +1396,5 @@
   "noperson": true,
   "source_file": "shop gallery image 5 (front view), cropped to the jacket: edits/n/cut/ref/s07_crop.jpg",
   "note": "Item-only cut-out generated from the shop's own photo: _1 ghost mannequin on white, _2 flat-lay warm off-white; 1200x1600."
- },
- {
-  "code": "COVER",
-  "shop": null,
-  "title": "Главное фото гайда (новогодний вариант 3, золотые огни)",
-  "color": null,
-  "price": null,
-  "url": null,
-  "sizes_in_stock": [],
-  "files": [
-   "files/COVER_1.jpg"
-  ],
-  "packshot_file": null,
-  "checked": "2026-12-09",
-  "generated": true,
-  "source_file": "files/COVER_orig.png",
-  "note": "Rodion picked variant 3 (C) 09.12 08:04Z. Generated from IMG_6101.PNG with ref Tiffany & Co. Holiday 2026 (W Magazine best-holiday-2026-campaigns). 1086x1448, 3:4."
  }
 ]
