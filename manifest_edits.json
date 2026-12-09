@@ -1375,6 +1375,37 @@
   "group": "replaces N30 (look 9)"
  },
  {
+  "code": "N52",
+  "shop": "ROKOVÁYA",
+  "title": "Платье мини из бахромы",
+  "color": "шампань",
+  "price": 9000,
+  "url": "https://rokovaya.ru/product/platie-mini-iz-bahromy-m",
+  "sizes_in_stock": [
+   "S (1 шт.)",
+   "L (1 шт.)"
+  ],
+  "files": [
+   "files/N52_1.jpg",
+   "files/N52_2.jpg",
+   "files/N52_3.jpg",
+   "files/N52_4.jpg",
+   "files/N52_5.jpg",
+   "files/N52_6.jpg",
+   "files/N52_7.jpg",
+   "files/N52_8.jpg",
+   "files/N52_9.jpg",
+   "files/N52_10.jpg",
+   "files/N52_11.jpg",
+   "files/N52_12.jpg",
+   "files/N52_13.jpg"
+  ],
+  "packshot_file": null,
+  "checked": "2026-12-09 HTTP 200",
+  "note": "Read 2026-12-09 via rokovaya.ru InSales product .json: XS 0, S 1, M 0, L 1. Champagne/milky shimmering fringe mini slip dress on adjustable straps, loose cut. Replaces N45 LR pearl sequin mini 6452616516-429 (sold out all sizes) in NY look 14 (with PFM black oversized jacket N46/N46C, WYSH black fur sandals N48, 2MOOD velvet clutch N47). All shop photos show a model; N52C = item-only cut-out. Runner-ups (Lamoda, read 2026-12-09 in Chrome): El'starme champagne/silver sequin wrap mini, long sleeve, 16 590, 42 qty 7 / 44 qty 20 / 46 qty 19, https://www.lamoda.ru/p/mp002xw1pz78/clothes-elstarme-plate/ ; To Be One silver sequin slip mini, 4 899 (was 6 999), 42 qty 1 / 44 0 / 46 0 / 48 qty 2, https://www.lamoda.ru/p/mp002xw1jf9r/clothes-tobeone-plate/ . No white/pearl/silver sequin mini in stock at LR, LIME (only black/pink), 2MOOD, PFM, Eclata, 1811, MISS 38 (DAZZLE is a sequin apron-tunic), BOLSHE SENSE.",
+  "group": "replaces N45 (look 14)"
+ },
+ {
   "code": "S07C",
   "shop": "THE PUH",
   "title": "Черная короткая шуба из эко-меха",
