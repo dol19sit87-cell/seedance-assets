@@ -1449,5 +1449,22 @@
   "noperson": true,
   "source_file": "edits/n52/cut/ref/n52_crop.jpg (crop of N52_5, face removed)",
   "note": "Item-only cut-out of N52 ROKOVÁYA champagne fringe mini (shop has no person-free photo): _1 ghost mannequin on white, _2 flat-lay. Generated 2026-12-09 from the shop photo crop."
+ },
+ {
+  "code": "COVER_TITLE",
+  "shop": null,
+  "title": "Главное фото гайда (новогодний вариант 3, золотые огни)",
+  "color": null,
+  "price": null,
+  "url": null,
+  "sizes_in_stock": [],
+  "files": [
+   "files/COVER_TITLE_1.jpg"
+  ],
+  "packshot_file": "files/COVER_TITLE_1.jpg",
+  "checked": "2026-12-09",
+  "generated": true,
+  "source_file": "files/COVER_orig.png",
+  "note": "Guide first page: COVER_1 (variant C) with lettering «ГАЙД СТИЛИСТА · 2026 / Новогодние образы» top-left. Rodion picked titled variant 1 on 2026-12-09 12:02Z. 2172x2896. Use as the guide cover instead of COVER_1."
  }
 ]
